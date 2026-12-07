@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Scaffold transferred into `contistell` with full git history; workflows and inherited automation intentionally excluded.
+- Repository references updated to `contistell-BrandBlitz` across documentation and code.
+
 All notable changes to this project will be documented in this file.
 
 Entries are generated automatically by
