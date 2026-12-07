@@ -34,7 +34,7 @@
     "@contistell-BrandBlitz/config": "workspace:*",
     "@contistell-BrandBlitz/stellar": "workspace:*",
     "@contistell-BrandBlitz/storage": "workspace:*",
-    "@fingerprintjs/fingerprintjs-pro": "3.12.9",
+    "@fingerprintjs/fingerprintjs-pro": "3.12.18",
     "@napi-rs/canvas": "0.1.97",
     "@stellar/stellar-sdk": "14.6.1",
     "bcryptjs": "3.0.3",
