@@ -31,7 +31,7 @@
     "minio:certs": "sudo bash scripts/generate-minio-certs.sh"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.10.2",
+    "@axe-core/playwright": "4.14.1",
     "@contistell-BrandBlitz/config": "workspace:*",
     "@playwright/test": "1.51.1",
     "@vitest/coverage-v8": "4.1.2",
