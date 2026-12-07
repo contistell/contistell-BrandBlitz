@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds a load-test database schema from the repo's SQL (issue #958).
 #
-# Why not `pnpm --filter @brandblitz/api migrate`? On a fresh database the
+# Why not `pnpm --filter @contistell-BrandBlitz/api migrate`? On a fresh database the
 # runner applies apps/api/migrations/ in lexicographic order, so
 # 00012-cursor-pagination-indexes.sql runs before 0007-archive-tables.sql and
 # fails. The API also reads tables that only exist in the root migrations/

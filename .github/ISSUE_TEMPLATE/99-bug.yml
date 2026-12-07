@@ -1,5 +1,5 @@
 name: "🐛 Bug Report"
-description: Report something that isn't working as expected in BrandBlitz.
+description: Report something that isn't working as expected in contistell-BrandBlitz.
 labels: ["bug"]
 body:
   - type: markdown

@@ -10,7 +10,7 @@ import {
   Registry,
   Gauge,
   collectDefaultMetrics,
-} from "/home/emperor-caesar/drips/BrandBlitz/node_modules/.pnpm/prom-client@15.1.3/node_modules/prom-client";
+} from "/home/emperor-caesar/contistell/contistell-BrandBlitz/node_modules/.pnpm/prom-client@15.1.3/node_modules/prom-client";
 
 const registry = new Registry();
 collectDefaultMetrics({ register: registry });

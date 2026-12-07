@@ -8,7 +8,7 @@ import { seedActiveChallenge, signInWithMockGoogle } from "./helpers";
 //
 // Requires the app stack to be running (same assumption as the other e2e specs:
 // web on http://localhost:3000, API reachable). Run via `pnpm --filter
-// @brandblitz/web a11y` or `pnpm e2e a11y`.
+// @contistell-BrandBlitz/web a11y` or `pnpm e2e a11y`.
 
 const OWNER = { email: "a11y-owner@example.com", name: "A11y Owner" };
 

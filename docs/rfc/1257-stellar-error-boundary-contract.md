@@ -2,7 +2,7 @@
 
 ## Problem Statement
 
-`packages/stellar` throws a mix of plain `Error`, `TypeError`, and `RangeError` instances with no shared shape, error codes, or a documented contract for what callers in `apps/api` should expect. Every call site in `apps/api` (routes, services, queue processors) that touches `@brandblitz/stellar` has to guess at the failure mode of the function it's calling and fashion its own ad-hoc `catch` logic. This makes it impossible to reliably distinguish retryable network/Horizon failures from permanent validation failures, and it means Sentry/monitoring context differs per call site instead of being consistent.
+`packages/stellar` throws a mix of plain `Error`, `TypeError`, and `RangeError` instances with no shared shape, error codes, or a documented contract for what callers in `apps/api` should expect. Every call site in `apps/api` (routes, services, queue processors) that touches `@contistell-BrandBlitz/stellar` has to guess at the failure mode of the function it's calling and fashion its own ad-hoc `catch` logic. This makes it impossible to reliably distinguish retryable network/Horizon failures from permanent validation failures, and it means Sentry/monitoring context differs per call site instead of being consistent.
 
 ## Current State
 

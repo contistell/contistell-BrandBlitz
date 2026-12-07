@@ -1,6 +1,6 @@
-# Contributing to BrandBlitz
+# Contributing to contistell-BrandBlitz
 
-Thank you for contributing to BrandBlitz — the skill-validated attention marketplace built on Stellar.
+Thank you for contributing to contistell-BrandBlitz — the skill-validated attention marketplace built on Stellar.
 
 ---
 
@@ -54,7 +54,7 @@ Branches that do not match this pattern will fail the branch-name check in CI.
 
 ## Commit Format
 
-BrandBlitz uses [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+contistell-BrandBlitz uses [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 ```
 <type>(<scope>): <short summary>
@@ -170,7 +170,7 @@ Maintainers may merge with a single approval for documentation-only changes.
 
 ## Drips Wave Participation Rules
 
-BrandBlitz is built as part of the [Drips programme](https://drips.network). The following rules apply to all Drips Wave contributions in this repository:
+contistell-BrandBlitz is built as part of the [Drips programme](https://drips.network). The following rules apply to all Drips Wave contributions in this repository:
 
 1. **All Stellar integrations must run on testnet during development.** Set `STELLAR_NETWORK=testnet` in your `.env`. Never commit mainnet credentials.
 2. **Every PR that touches Stellar code must include a testnet transaction hash** in the PR description demonstrating the happy path works end-to-end. Use the `stellar-cli` or Stellar Laboratory to verify.
@@ -290,7 +290,7 @@ If your PR touches `apps/web`, check the bundle budget locally before pushing. R
 repo root, after a production build:
 
 ```bash
-pnpm --filter @brandblitz/web build   # prerequisite: writes apps/web/.next/static/chunks
+pnpm --filter @contistell-BrandBlitz/web build   # prerequisite: writes apps/web/.next/static/chunks
 pnpm check:bundle                     # scripts/check-bundle-budget.mjs vs docs/perf/bundle-baseline.txt
 ```
 
@@ -309,8 +309,8 @@ columns mean, and how to diff it against the baseline to find the chunk that gre
 
 ```bash
 # 1. Fork and clone
-git clone https://github.com/<your-fork>/brandblitz.git
-cd brandblitz
+git clone https://github.com/<your-fork>/contistell-BrandBlitz.git
+cd contistell-BrandBlitz
 
 # 2. Install dependencies
 pnpm install
@@ -326,9 +326,9 @@ pnpm setup:secrets
 docker compose --profile infra up
 
 # 4b. (Optional) Seed the database with fixture data — 50 users, 3 brands, 6 challenges, 200 sessions
-pnpm --filter @brandblitz/api seed
+pnpm --filter @contistell-BrandBlitz/api seed
 # Re-run with --reset to wipe and re-seed from scratch:
-# pnpm --filter @brandblitz/api seed -- --reset
+# pnpm --filter @contistell-BrandBlitz/api seed -- --reset
 # Or use SEED_DEV=1 to auto-seed on docker compose up (see docker-compose.override.yml)
 
 # 4c. (Optional) Fully reset local Postgres — drop all data, reapply migrations, optionally re-seed:
@@ -356,13 +356,13 @@ and re-checks incrementally on every save:
 
 ```bash
 # API only
-pnpm type-check:watch --filter=@brandblitz/api
+pnpm type-check:watch --filter=@contistell-BrandBlitz/api
 
 # Web only
-pnpm type-check:watch --filter=@brandblitz/web
+pnpm type-check:watch --filter=@contistell-BrandBlitz/web
 # Or directly in the workspace:
-pnpm --filter @brandblitz/api type-check:watch
-pnpm --filter @brandblitz/web type-check:watch
+pnpm --filter @contistell-BrandBlitz/api type-check:watch
+pnpm --filter @contistell-BrandBlitz/web type-check:watch
 ```
 
 The root `type-check:watch` script is a convenience wrapper around `turbo run type-check:watch`
@@ -378,29 +378,29 @@ instead of running it across the whole monorepo.
 
 | Workspace              | Package name                  | Scripts                            |
 | ---------------------- | ----------------------------- | ---------------------------------- |
-| `apps/api`             | `@brandblitz/api`             | build, dev, lint, test, type-check |
-| `apps/web`             | `@brandblitz/web`             | build, dev, lint, test, type-check |
-| `apps/deposit-monitor` | `@brandblitz/deposit-monitor` | build, dev, lint, test, type-check |
-| `packages/config`      | `@brandblitz/config`          | build, dev, type-check             |
-| `packages/stellar`     | `@brandblitz/stellar`         | build, dev, lint, test, type-check |
-| `packages/storage`     | `@brandblitz/storage`         | build, dev, lint, test, type-check |
+| `apps/api`             | `@contistell-BrandBlitz/api`             | build, dev, lint, test, type-check |
+| `apps/web`             | `@contistell-BrandBlitz/web`             | build, dev, lint, test, type-check |
+| `apps/deposit-monitor` | `@contistell-BrandBlitz/deposit-monitor` | build, dev, lint, test, type-check |
+| `packages/config`      | `@contistell-BrandBlitz/config`          | build, dev, type-check             |
+| `packages/stellar`     | `@contistell-BrandBlitz/stellar`         | build, dev, lint, test, type-check |
+| `packages/storage`     | `@contistell-BrandBlitz/storage`         | build, dev, lint, test, type-check |
 
 ```bash
 # turbo: honours turbo.json dependsOn (e.g. builds ^dependencies first) and caching
-pnpm turbo run build --filter=@brandblitz/api
-pnpm turbo run test --filter=@brandblitz/stellar
-pnpm turbo run lint --filter=@brandblitz/web
+pnpm turbo run build --filter=@contistell-BrandBlitz/api
+pnpm turbo run test --filter=@contistell-BrandBlitz/stellar
+pnpm turbo run lint --filter=@contistell-BrandBlitz/web
 
 # Include the package's workspace dependencies too
-pnpm turbo run build --filter=@brandblitz/api...
+pnpm turbo run build --filter=@contistell-BrandBlitz/api...
 
 # pnpm: runs the script directly in that workspace, no turbo pipeline
-pnpm --filter @brandblitz/api build
-pnpm --filter @brandblitz/storage test
-pnpm --filter @brandblitz/deposit-monitor lint
+pnpm --filter @contistell-BrandBlitz/api build
+pnpm --filter @contistell-BrandBlitz/storage test
+pnpm --filter @contistell-BrandBlitz/deposit-monitor lint
 ```
 
-A task a package doesn't define (e.g. `lint` in `@brandblitz/config`) is skipped by turbo
+A task a package doesn't define (e.g. `lint` in `@contistell-BrandBlitz/config`) is skipped by turbo
 and errors under `pnpm --filter`.
 
 ### Common Issues
@@ -409,7 +409,7 @@ and errors under `pnpm --filter`.
 | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `Error: STELLAR_HOT_WALLET_SECRET required` | Set `STELLAR_HOT_WALLET_SECRET=SA...` in `.env`. Generate a testnet keypair with `stellar-cli keys generate`.                                                          |
 | S3 uploads fail locally                     | Ensure MinIO is running (`docker compose up minio minio-setup`) and `S3_ACCESS_KEY_ID`/`S3_SECRET_ACCESS_KEY` match `MINIO_ROOT_USER`/`MINIO_ROOT_PASSWORD` in `.env`. |
-| `OZ_FACILITATOR_API_KEY required`           | Required only for CareGuard services. Not needed for BrandBlitz.                                                                                                       |
+| `OZ_FACILITATOR_API_KEY required`           | Required only for CareGuard services. Not needed for contistell-BrandBlitz.                                                                                                       |
 | PostgreSQL connection refused               | Run `docker compose up postgres` and check `DATABASE_URL` points to `localhost:5432`.                                                                                  |
 | `pnpm: command not found`                   | Install with `npm install -g pnpm@10.33.0`.                                                                                                                            |
 | NextAuth `NEXTAUTH_SECRET` error            | Set `NEXTAUTH_SECRET` (same value as `JWT_SECRET` is fine for local dev).                                                                                              |

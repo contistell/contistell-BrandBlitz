@@ -12,13 +12,13 @@ escrow logic lives where it does, why migrations are home-grown rather
 than Prisma/Knex. Tribal knowledge slows reviews, encourages rework,
 and makes onboarding take longer than it should.
 
-The existing `docs/` tree explains _what_ BrandBlitz does, not _why_
+The existing `docs/` tree explains _what_ contistell-BrandBlitz does, not _why_
 the engineering choices are what they are. ADR 001 (phone storage) is
 the only counter-example today.
 
 ## Decision
 
-BrandBlitz captures load-bearing engineering decisions as
+contistell-BrandBlitz captures load-bearing engineering decisions as
 **Architecture Decision Records** (ADRs) under `docs/adr/`, following
 the Michael Nygard format.
 

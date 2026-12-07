@@ -4,7 +4,7 @@ import { createApiToken, seedActiveChallenge, signInWithMockGoogle } from "./hel
 import { WARMUP_MIN_SECONDS } from "../../apps/web/src/components/game/constants";
 
 const DB_URL =
-  process.env.DATABASE_URL ?? "postgresql://brandblitz:brandblitz_dev@localhost:5432/brandblitz";
+  process.env.DATABASE_URL ?? "postgresql://contistell-BrandBlitz:brandblitz_dev@localhost:contistell/contistell-BrandBlitz";
 const API_BASE_URL = process.env.E2E_API_BASE_URL ?? "http://localhost/api";
 
 test.describe("BadgeUnlockModal after a badge-awarding game (#822)", () => {
@@ -81,7 +81,7 @@ test.describe("BadgeUnlockModal after a badge-awarding game (#822)", () => {
     const shareLink = dialog.getByRole("link", { name: "Share on X" });
     await expect(shareLink).toHaveAttribute(
       "href",
-      /text=I\+just\+earned\+First\+Win\+on\+BrandBlitz!/
+      /text=I\+just\+earned\+First\+Win\+on\+contistell-BrandBlitz!/
     );
 
     // 4. Escape dismisses the modal and records the dismissal in sessionStorage.

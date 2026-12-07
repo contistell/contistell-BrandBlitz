@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz maintains versioned legal documents (Terms of Service, Privacy Policy) accessible through standardized API endpoints. This guide explains how to view current and historical versions, why versioning matters, and how to check which version a user accepted.
+contistell-BrandBlitz maintains versioned legal documents (Terms of Service, Privacy Policy) accessible through standardized API endpoints. This guide explains how to view current and historical versions, why versioning matters, and how to check which version a user accepted.
 
 ## Document Types
 
@@ -126,25 +126,25 @@ Users have the right to know:
 ### As a User
 
 1. **Check your acceptance status:**
-   - Visit: `https://api.brandblitz.com/legal/status` (requires authentication)
+   - Visit: `https://api.contistell-BrandBlitz.com/legal/status` (requires authentication)
    - View the `version` field for each document type
 
 2. **View the document you accepted:**
    - Use the version from step 1
-   - Visit: `https://api.brandblitz.com/legal/tos/{version}`
-   - Or: `https://api.brandblitz.com/legal/privacy/{version}`
+   - Visit: `https://api.contistell-BrandBlitz.com/legal/tos/{version}`
+   - Or: `https://api.contistell-BrandBlitz.com/legal/privacy/{version}`
 
 3. **Example workflow:**
 
    ```bash
    # 1. Get your acceptance status
    curl --oauth2-bearer "$ACCESS_TOKEN" \
-     https://api.brandblitz.com/legal/status
+     https://api.contistell-BrandBlitz.com/legal/status
 
    # Response shows you accepted ToS version "2024-01-15"
 
    # 2. View that specific version
-   curl https://api.brandblitz.com/legal/tos/2024-01-15
+   curl https://api.contistell-BrandBlitz.com/legal/tos/2024-01-15
    ```
 
 ### In the Web Application
@@ -262,5 +262,5 @@ CREATE TABLE legal_documents (
 For questions about legal document versions:
 
 - Technical: Review `apps/api/src/routes/legal.ts`
-- Legal: Contact legal@brandblitz.com
-- User support: support@brandblitz.com
+- Legal: Contact legal@contistell-BrandBlitz.com
+- User support: support@contistell-BrandBlitz.com

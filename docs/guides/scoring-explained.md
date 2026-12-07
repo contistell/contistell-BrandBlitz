@@ -1,6 +1,6 @@
 # Scoring Explained
 
-Exactly how BrandBlitz calculates round scores, aggregates them into a challenge total, breaks ties, and turns scores into leaderboard rank and USDC payouts.
+Exactly how contistell-BrandBlitz calculates round scores, aggregates them into a challenge total, breaks ties, and turns scores into leaderboard rank and USDC payouts.
 
 > Source of truth: `apps/api/src/services/scoring.ts` (`calculateRoundScore`, `rankWinners`)
 > and `apps/api/src/db/queries/sessions.ts` (`getLeaderboard`).

@@ -91,7 +91,7 @@ Under burst traffic (100 RPS), 1 s scraping increases tail latency only when a r
 
 ```bash
 npx tsx scripts/benchmark-metrics.ts
-# or: pnpm --filter @brandblitz/api bench for stellar benchmark comparison
+# or: pnpm --filter @contistell-BrandBlitz/api bench for stellar benchmark comparison
 ```
 
 Script uses absolute `prom-client` path to avoid pnpm symlink issues in CI.

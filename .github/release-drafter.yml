@@ -101,7 +101,7 @@ template: |
 
   ### 🔗 Deployment
 
-  - **Staging:** https://staging.brandblitz.app
-  - **Production:** https://brandblitz.app
+  - **Staging:** https://staging.contistell-BrandBlitz.app
+  - **Production:** https://contistell-BrandBlitz.app
 
   **Full Changelog:** https://github.com/$OWNER/$REPOSITORY/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION

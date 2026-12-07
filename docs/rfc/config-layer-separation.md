@@ -7,7 +7,7 @@
 
 ## Problem Statement
 
-BrandBlitz has two distinct configuration systems that look similar but serve different purposes:
+contistell-BrandBlitz has two distinct configuration systems that look similar but serve different purposes:
 
 1. **Environment-based boot-time config** (`apps/api/src/lib/config.ts`, `config-schema.ts`)
 2. **DB-backed runtime-tunable config** (`apps/api/src/db/queries/config.ts`, `routes/admin/config.ts`)
@@ -43,7 +43,7 @@ There is no documented boundary for which settings belong where, leading to:
   database: {
     host: "localhost",
     port: 5432,
-    name: "brandblitz",
+    name: "contistell-BrandBlitz",
     user: "admin",
     password: "secret"
   },

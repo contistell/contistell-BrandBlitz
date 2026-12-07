@@ -102,4 +102,4 @@ Interpretation:
 
 File a post-mortem if challenge launches were blocked for more than 30
 minutes or the incident consumed more than half of the monthly error budget.
-Link template: [post-mortem template](https://www.notion.so/brandblitz/post-mortem-template)
+Link template: [post-mortem template](https://contistell/contistell-BrandBlitz/post-mortem-template)

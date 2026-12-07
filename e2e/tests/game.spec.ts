@@ -57,7 +57,7 @@ test("player can complete warmup, play 3 rounds, and reach results", async ({ pa
 
   // Test verifies session_round_scores has one row per round with correct score and correct values in PostgreSQL
   const dbUrl =
-    process.env.DATABASE_URL ?? "postgresql://brandblitz:brandblitz_dev@localhost:5432/brandblitz";
+    process.env.DATABASE_URL ?? "postgresql://contistell-BrandBlitz:brandblitz_dev@localhost:contistell/contistell-BrandBlitz";
   const pool = new pg.Pool({ connectionString: dbUrl });
   const result = await pool.query(
     "SELECT * FROM session_round_scores WHERE session_id = $1 ORDER BY round ASC",

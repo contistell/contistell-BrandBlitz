@@ -1,6 +1,6 @@
 # Referral Program
 
-How BrandBlitz referral links work, how bonuses are earned and credited, and who is eligible.
+How contistell-BrandBlitz referral links work, how bonuses are earned and credited, and who is eligible.
 
 > Feature surface: **Referral Hub** at `apps/web/src/app/profile/referrals/page.tsx`
 > · API: `GET /users/me/referrals`, `GET /users/me/referrals/stats`
@@ -11,7 +11,7 @@ How BrandBlitz referral links work, how bonuses are earned and credited, and who
 2. Your personal referral link is shown in the "Your Referral Link" card. It looks like:
 
    ```
-   https://brandblitz.app?ref=ABC234
+   https://contistell-BrandBlitz.app?ref=ABC234
    ```
 
 3. Copy it with the **Copy** button, or share directly with **Share on X**.

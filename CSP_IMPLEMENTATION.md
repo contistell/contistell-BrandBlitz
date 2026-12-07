@@ -65,7 +65,7 @@ Implemented strict nonce-based CSP to prevent XSS attacks via brand descriptions
 
 ### 7. **Environment Variables** (`.env.example`)
 
-- Added `NEXT_PUBLIC_CDN_HOST=assets.brandblitz.app`
+- Added `NEXT_PUBLIC_CDN_HOST=assets.contistell-BrandBlitz.app`
 - Used by middleware to build CSP header
 
 ## CSP Policy Breakdown

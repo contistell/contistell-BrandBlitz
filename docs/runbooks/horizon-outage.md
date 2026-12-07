@@ -85,7 +85,7 @@ docker compose logs api --tail=100 | grep -i "horizon\|stellar\|payout"
 ## Post-mortem
 
 After resolution, file a post-mortem if the outage exceeded 30 minutes or affected > 50 users.
-Link template: [post-mortem template](https://www.notion.so/brandblitz/post-mortem-template)
+Link template: [post-mortem template](https://contistell/contistell-BrandBlitz/post-mortem-template)
 
 ## Related
 

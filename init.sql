@@ -1,4 +1,4 @@
--- BrandBlitz PostgreSQL bootstrap.
+-- contistell-BrandBlitz PostgreSQL bootstrap.
 -- Fresh installs load the baseline schema, then the forward migrations.
 -- The files are included relative to this script so `psql -f init.sql` works
 -- both in CI and in the Postgres container used by docker-compose.

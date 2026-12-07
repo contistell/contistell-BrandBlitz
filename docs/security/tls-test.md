@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz uses Mozilla's **Intermediate** TLS configuration:
+contistell-BrandBlitz uses Mozilla's **Intermediate** TLS configuration:
 
 - Protocols: TLSv1.2, TLSv1.3
 - `ssl_prefer_server_ciphers on` — server selects the strongest mutually-supported cipher
@@ -12,7 +12,7 @@ BrandBlitz uses Mozilla's **Intermediate** TLS configuration:
 ## Running testssl.sh against staging
 
 ```bash
-docker run --rm drwetter/testssl.sh --severity MEDIUM https://staging.brandblitz.io
+docker run --rm drwetter/testssl.sh --severity MEDIUM https://staging.contistell-BrandBlitz.io
 ```
 
 Key items to verify:

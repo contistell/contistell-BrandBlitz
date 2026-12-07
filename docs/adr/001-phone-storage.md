@@ -6,13 +6,13 @@ Accepted
 
 ## Context
 
-BrandBlitz verifies phone ownership with Twilio, but the database schema drifted: the application code expected a `phone_hash` column while the schema still exposed `phone_number`.
+contistell-BrandBlitz verifies phone ownership with Twilio, but the database schema drifted: the application code expected a `phone_hash` column while the schema still exposed `phone_number`.
 
 Phone numbers are highly sensitive personal data. A raw phone number in the database increases the blast radius of a database leak because attackers can directly re-identify users, target them with phishing, or correlate accounts with external datasets.
 
 ## Decision
 
-BrandBlitz will store a one-way HMAC hash of a normalized phone number instead of the raw phone number.
+contistell-BrandBlitz will store a one-way HMAC hash of a normalized phone number instead of the raw phone number.
 
 - Canonical form: normalized E.164 string, for example `+15551234567`
 - Algorithm: HMAC-SHA256
@@ -39,7 +39,7 @@ The application verifies ownership with Twilio first, then hashes the normalized
   `users` table with `phone_hash TEXT UNIQUE`, `phone_verified BOOLEAN NOT NULL
 DEFAULT FALSE` and `phone_verified_at TIMESTAMPTZ`, plus
   `idx_users_phone_hash`. It has no `phone_number` column. Any database built
-  from `init.sql` or `pnpm --filter @brandblitz/api migrate` already matches
+  from `init.sql` or `pnpm --filter @contistell-BrandBlitz/api migrate` already matches
   this ADR, and there is nothing further to apply.
 - **Known gap: no forward migration exists in the live migration tree.** The
   `phone_number` → `phone_hash` transition this ADR originally described lives

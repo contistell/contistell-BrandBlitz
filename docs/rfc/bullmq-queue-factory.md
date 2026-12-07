@@ -7,7 +7,7 @@
 
 ## Problem Statement
 
-BrandBlitz has seven independent Queue/Worker definitions in `apps/api/src/queues/`:
+contistell-BrandBlitz has seven independent Queue/Worker definitions in `apps/api/src/queues/`:
 
 1. `payout.queue.ts` - Payment processing
 2. `league.queue.ts` - League lifecycle events

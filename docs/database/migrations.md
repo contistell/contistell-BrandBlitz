@@ -13,8 +13,8 @@ files under `apps/api/migrations/`.
 | Scenario                        | What to run                                    |
 | ------------------------------- | ---------------------------------------------- |
 | Fresh install / CI from scratch | `psql -f init.sql`                             |
-| Existing database upgrade       | `pnpm --filter @brandblitz/api migrate`        |
-| Migration verification in CI    | `pnpm --filter @brandblitz/api migrate:dryrun` |
+| Existing database upgrade       | `pnpm --filter @contistell-BrandBlitz/api migrate`        |
+| Migration verification in CI    | `pnpm --filter @contistell-BrandBlitz/api migrate:dryrun` |
 
 ### Filename convention
 
@@ -38,7 +38,7 @@ renamed — renaming an applied migration would require rewriting the
 `schema_migrations` table on every environment, which risks downtime. Only
 new migration files are required to follow the pattern.
 
-`pnpm --filter @brandblitz/api migrate:lint` (wired into CI, see
+`pnpm --filter @contistell-BrandBlitz/api migrate:lint` (wired into CI, see
 `.github/workflows/ci.yml`) enforces this for every file that isn't in the
 grandfathered list.
 

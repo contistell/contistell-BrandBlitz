@@ -105,7 +105,7 @@ async function main(): Promise<void> {
   const oldKeypair = Keypair.fromSecret(oldSecret);
   const newKeypair = Keypair.random();
 
-  console.log("\n=== BrandBlitz Hot-Wallet Rotation ===");
+  console.log("\n=== contistell-BrandBlitz Hot-Wallet Rotation ===");
   console.log(`Network      : ${network}`);
   console.log(`Old public   : ${oldKeypair.publicKey()}`);
   console.log(`New public   : ${newKeypair.publicKey()}`);

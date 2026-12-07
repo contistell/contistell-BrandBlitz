@@ -8,7 +8,7 @@ OpenTelemetry half is decided but **not yet built** (see
 
 ## Context
 
-BrandBlitz needs production observability across three distinct
+contistell-BrandBlitz needs production observability across three distinct
 lenses:
 
 1. **Application errors** — uncaught exceptions, request-level

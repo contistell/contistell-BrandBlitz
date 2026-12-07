@@ -406,7 +406,7 @@ describe("combineSignatures", () => {
     })
       .addOperation(
         Operation.setOptions({
-          homeDomain: "brandblitz.example",
+          homeDomain: "contistell-BrandBlitz.example",
         })
       )
       .setTimeout(300)

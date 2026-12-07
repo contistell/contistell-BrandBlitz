@@ -1,6 +1,6 @@
 # Database Reference
 
-This document explains the canonical BrandBlitz schema, the current table relationships, and the ownership rules used by contributors and auditors.
+This document explains the canonical contistell-BrandBlitz schema, the current table relationships, and the ownership rules used by contributors and auditors.
 
 ![Database ER Diagram](./db/er.svg)
 
@@ -347,7 +347,7 @@ pnpm docs:db
 If `DATABASE_URL` is unset, the script defaults to the local development DB at:
 
 ```bash
-postgresql://brandblitz:brandblitz_dev@127.0.0.1:5432/brandblitz?sslmode=disable
+postgresql://contistell-BrandBlitz:brandblitz_dev@127.0.0.1:contistell/contistell-BrandBlitz?sslmode=disable
 ```
 
 CI asserts that the generated diagram matches `docs/db/er.svg`.

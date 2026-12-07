@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz uses **refresh-token rotation** with a Redis-backed revocation list.
+contistell-BrandBlitz uses **refresh-token rotation** with a Redis-backed revocation list.
 Every `/auth/refresh` call issues a new refresh token and marks the old `jti` as
 used. If a used `jti` is presented again (reuse attack), **all** of the user's
 refresh tokens are revoked and the user is force-signed-out.

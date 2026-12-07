@@ -1,5 +1,5 @@
 {
-  "name": "@brandblitz/deposit-monitor",
+  "name": "@contistell-BrandBlitz/deposit-monitor",
   "version": "1.0.0",
   "private": true,
   "engines": {
@@ -15,7 +15,7 @@
     "test": "corepack pnpm exec vitest run"
   },
   "dependencies": {
-    "@brandblitz/stellar": "workspace:*",
+    "@contistell-BrandBlitz/stellar": "workspace:*",
     "ioredis": "5.10.1",
     "winston": "3.19.0",
     "zod": "4.3.6"

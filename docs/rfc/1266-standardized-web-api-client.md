@@ -36,7 +36,7 @@ const leaderboard = await fetch(`${baseUrl}/api/leaderboard`, {
 ### OpenAPI Spec Status
 
 - `docs/openapi.yml` exists and is auto-generated from `apps/api/src/routes/openapi/*.openapi.ts`
-- Generated via `pnpm --filter @brandblitz/api gen:openapi`
+- Generated via `pnpm --filter @contistell-BrandBlitz/api gen:openapi`
 - CI ensures spec stays in sync with routes
 - **Not currently used for client generation**
 
@@ -57,7 +57,7 @@ const leaderboard = await fetch(`${baseUrl}/api/leaderboard`, {
 Create `apps/web/src/lib/api-client.ts` with:
 
 ```typescript
-import type { API } from "@brandblitz/api-client"; // Auto-generated from openapi.yml
+import type { API } from "@contistell-BrandBlitz/api-client"; // Auto-generated from openapi.yml
 
 type RequestConfig = {
   skipAuth?: boolean;
@@ -123,7 +123,7 @@ pnpm dlx @openapitools/openapi-generator-cli generate \
 Then wrap with domain methods:
 
 ```typescript
-import { LeaderboardApi, SessionsApi } from "@brandblitz/api-client-generated";
+import { LeaderboardApi, SessionsApi } from "@contistell-BrandBlitz/api-client-generated";
 
 export class APIClient {
   private leaderboardApi: LeaderboardApi;

@@ -1,6 +1,6 @@
 # Implementation Summary: Issues #202, #208, #227, #77
 
-This document provides a comprehensive overview of the implementations for BrandBlitz issues.
+This document provides a comprehensive overview of the implementations for contistell-BrandBlitz issues.
 
 ## Summary
 
@@ -47,7 +47,7 @@ CREATE UNIQUE INDEX IF NOT EXISTS users_username_unique
 
 #### Test Coverage: `apps/api/src/db/queries/users.username.test.ts`
 
-_(Moved from root directory so it is executed by `vitest` under `@brandblitz/api`)_
+_(Moved from root directory so it is executed by `vitest` under `@contistell-BrandBlitz/api`)_
 
 Comprehensive Vitest tests covering:
 

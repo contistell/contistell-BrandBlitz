@@ -22,11 +22,11 @@ services:
       - /bin/sh
       - -c
       - |
-        pnpm --filter @brandblitz/api migrate
+        pnpm --filter @contistell-BrandBlitz/api migrate
         if [ "$$SEED_DEV" = "1" ]; then
-          pnpm --filter @brandblitz/api seed
+          pnpm --filter @contistell-BrandBlitz/api seed
         fi
-        exec pnpm --filter @brandblitz/api dev
+        exec pnpm --filter @contistell-BrandBlitz/api dev
     volumes:
       - ./apps/api/src:/app/apps/api/src:ro
       - ./packages:/app/packages:ro
@@ -40,7 +40,7 @@ services:
   worker:
     build:
       target: dev
-    command: ["pnpm", "--filter", "@brandblitz/api", "dev:worker"]
+    command: ["pnpm", "--filter", "@contistell-BrandBlitz/api", "dev:worker"]
     volumes:
       - ./apps/api/src:/app/apps/api/src:ro
       - ./packages:/app/packages:ro
@@ -50,7 +50,7 @@ services:
   web:
     build:
       target: dev
-    command: ["pnpm", "--filter", "@brandblitz/web", "dev"]
+    command: ["pnpm", "--filter", "@contistell-BrandBlitz/web", "dev"]
     volumes:
       - ./apps/web/src:/app/apps/web/src:ro
       - ./apps/web/public:/app/apps/web/public:ro

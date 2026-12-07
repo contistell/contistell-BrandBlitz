@@ -31,4 +31,4 @@ body:
     attributes:
       label: Resources
       description: Links to documentation, Figma, related issues, or other resources.
-      placeholder: "e.g., https://github.com/BrandBlitz/brandblitz/docs/stellar-architecture.md"
+      placeholder: "e.g., https://github.com/contistell/contistell-BrandBlitz/docs/stellar-architecture.md"

@@ -1,6 +1,6 @@
 # File Storage
 
-BrandBlitz uses S3-compatible object storage (MinIO in development, Cloudflare R2 in production) for brand logos, product images, and user avatars. Files are uploaded **client-direct** — they never pass through the API server.
+contistell-BrandBlitz uses S3-compatible object storage (MinIO in development, Cloudflare R2 in production) for brand logos, product images, and user avatars. Files are uploaded **client-direct** — they never pass through the API server.
 
 ---
 
@@ -73,7 +73,7 @@ The client-side abort handles the common case. For orphans that slip through (cl
 // apps/api/src/queues/processors/orphan-upload.processor.ts
 import { Job } from "bullmq";
 import { DeleteObjectCommand, ListObjectsV2Command } from "@aws-sdk/client-s3";
-import { s3, BUCKETS } from "@brandblitz/storage";
+import { s3, BUCKETS } from "@contistell-BrandBlitz/storage";
 import { db } from "../db";
 
 export async function reapOrphanUploads(_job: Job): Promise<void> {

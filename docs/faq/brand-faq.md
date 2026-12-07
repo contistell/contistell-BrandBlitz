@@ -1,6 +1,6 @@
 # Brand Admin FAQ
 
-Frequently asked questions for brand administrators using the BrandBlitz dashboard, analytics, and question-review workflow.
+Frequently asked questions for brand administrators using the contistell-BrandBlitz dashboard, analytics, and question-review workflow.
 
 ---
 
@@ -15,7 +15,7 @@ The minimum pool for any challenge is **100 USDC**. This is enforced at challeng
 
 ### How do I request a refund?
 
-Refunds are **admin-initiated** — there is no automatic refund window. To request a refund, contact the BrandBlitz support team. Refunds are processed via `POST /admin/challenges/:id/refund` and are subject to these conditions:
+Refunds are **admin-initiated** — there is no automatic refund window. To request a refund, contact the contistell-BrandBlitz support team. Refunds are processed via `POST /admin/challenges/:id/refund` and are subject to these conditions:
 
 - The challenge must **not** already be settled (i.e. payouts have not been distributed).
 - A deposit transaction must exist on-chain.
@@ -120,7 +120,7 @@ If a challenge ends with zero completed sessions, no payouts are processed. The 
 
 ### How are payout costs calculated?
 
-Payout costs are the sum of Stellar network fees for all payment operations. BrandBlitz batches up to 50 Payment operations per transaction, so the total fee is typically around **$0.0007** regardless of the number of winners. The `cost_per_completed_session_usdc` metric on the dashboard divides total payout costs by the number of completed sessions.
+Payout costs are the sum of Stellar network fees for all payment operations. contistell-BrandBlitz batches up to 50 Payment operations per transaction, so the total fee is typically around **$0.0007** regardless of the number of winners. The `cost_per_completed_session_usdc` metric on the dashboard divides total payout costs by the number of completed sessions.
 
 **Route:** `GET /challenges/:id/stats`  
 **Dashboard:** [View Analytics](/docs/guides/funding-a-challenge)
@@ -129,7 +129,7 @@ Payout costs are the sum of Stellar network fees for all payment operations. Bra
 
 ### Where can I find my brand on the public listing?
 
-BrandBlitz maintains a public brand catalog at `GET /brands/public`. This endpoint requires no authentication and returns brand name, tagline, logo, and active challenge count. It is the only unauthenticated brand-listing endpoint.
+contistell-BrandBlitz maintains a public brand catalog at `GET /brands/public`. This endpoint requires no authentication and returns brand name, tagline, logo, and active challenge count. It is the only unauthenticated brand-listing endpoint.
 
 If your brand does not appear, ensure you have created at least one brand kit via the dashboard. The listing includes all non-deleted brands ordered alphabetically.
 

@@ -3,7 +3,7 @@
 ## Background
 
 Brand logos and product images are uploaded to MinIO / Cloudflare R2 and served
-from `https://assets.brandblitz.app`. After `optimizeImage` runs, every object
+from `https://assets.contistell-BrandBlitz.app`. After `optimizeImage` runs, every object
 is stored with:
 
 ```text
@@ -45,13 +45,13 @@ needed.
 curl -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
   -H "Authorization: Bearer ${CF_API_TOKEN}" \
   -H "Content-Type: application/json" \
-  --data '{"files":["https://assets.brandblitz.app/<bucket>/<key>"]}'
+  --data '{"files":["https://assets.contistell-BrandBlitz.app/<bucket>/<key>"]}'
 ```
 
 Confirm the purge succeeded:
 
 ```bash
-curl -I "https://assets.brandblitz.app/<bucket>/<key>"
+curl -I "https://assets.contistell-BrandBlitz.app/<bucket>/<key>"
 # Look for: cf-cache-status: MISS  (first hit after purge)
 # Subsequent hits show:  cf-cache-status: HIT
 ```
@@ -64,7 +64,7 @@ the nginx `proxy_cache` directive is enabled:
 
 ```bash
 # On the nginx host — clear the cache directory for the affected path
-find /var/cache/nginx -name "$(echo -n 'GET https://assets.brandblitz.app/<key>' | md5sum | cut -d' ' -f1)" -delete
+find /var/cache/nginx -name "$(echo -n 'GET https://assets.contistell-BrandBlitz.app/<key>' | md5sum | cut -d' ' -f1)" -delete
 nginx -s reload
 ```
 
@@ -74,11 +74,11 @@ nginx -s reload
 
 ```bash
 # 1. First request — expect a cache MISS or 200 from origin
-curl -sI "https://assets.brandblitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
+curl -sI "https://assets.contistell-BrandBlitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
   | grep -E "HTTP|cache-control|cf-cache-status"
 
 # 2. Second request — expect HIT and immutable header still present
-curl -sI "https://assets.brandblitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
+curl -sI "https://assets.contistell-BrandBlitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
   | grep -E "HTTP|cache-control|cf-cache-status"
 
 # Expected on second request:
@@ -90,7 +90,7 @@ curl -sI "https://assets.brandblitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
 For a 304 smoke test (client-side validation):
 
 ```bash
-curl -sI "https://assets.brandblitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
+curl -sI "https://assets.contistell-BrandBlitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
   --header "If-None-Match: <etag-from-first-response>"
 # Expected: HTTP/2 304
 ```
@@ -102,7 +102,7 @@ curl -sI "https://assets.brandblitz.app/brand-assets/logos/<uuid>-<hash>.webp" \
 ```bash
 # List all keys for a brand prefix, then purge in batches of 30 (CF limit)
 aws s3 ls s3://brand-assets/logos/ --endpoint-url "${S3_ENDPOINT}" \
-  | awk '{print "https://assets.brandblitz.app/brand-assets/logos/" $4}' \
+  | awk '{print "https://assets.contistell-BrandBlitz.app/brand-assets/logos/" $4}' \
   | xargs -n30 bash -c '
       URLS=$(printf '\''"%.s%s"'\'' "$@" | jq -Rs "split(\"\n\") | map(select(. != \"\"))"); \
       curl -sX POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \

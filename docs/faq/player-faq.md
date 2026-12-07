@@ -1,6 +1,6 @@
 # Player FAQ
 
-Frequently asked questions about earnings, challenges, streaks, referrals, and leagues on BrandBlitz.
+Frequently asked questions about earnings, challenges, streaks, referrals, and leagues on contistell-BrandBlitz.
 
 ---
 

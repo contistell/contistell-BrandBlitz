@@ -1,6 +1,6 @@
 # API Surface Overview
 
-This document lists every route namespace in the BrandBlitz API and its access level. Read this before building a third-party integration — **admin routes are not part of the public API contract** and may change without notice.
+This document lists every route namespace in the contistell-BrandBlitz API and its access level. Read this before building a third-party integration — **admin routes are not part of the public API contract** and may change without notice.
 
 ## Access Levels
 

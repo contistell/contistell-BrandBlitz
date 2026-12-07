@@ -1,4 +1,4 @@
-# BrandBlitz Trivy Ignore File
+# contistell-BrandBlitz Trivy Ignore File
 # Document accepted CVE false positives or exceptions here.
 # Format: CVE-YYYY-XXXX exp:YYYY-MM-DD
 #

@@ -1,6 +1,6 @@
 # Workspace Graph
 
-Internal dependency graph for the BrandBlitz pnpm + Turborepo monorepo.
+Internal dependency graph for the contistell-BrandBlitz pnpm + Turborepo monorepo.
 Verified against actual `package.json` `dependencies` (workspace:`*`) in each workspace
 and against `pnpm-workspace.yaml` / `turbo.json` ordering.
 
@@ -23,19 +23,19 @@ Turborepo build ordering in [`turbo.json`](../../turbo.json):
 This means a package build runs before any app that depends on it. The graph below
 shows _which_ apps depend on _which_ packages.
 
-## Internal `@brandblitz/*` dependencies
+## Internal `@contistell-BrandBlitz/*` dependencies
 
-| Workspace                                                  | Internal dependencies (`@brandblitz/*`)                            | What it imports                                                                                                                                    | Source                                                                         |
+| Workspace                                                  | Internal dependencies (`@contistell-BrandBlitz/*`)                            | What it imports                                                                                                                                    | Source                                                                         |
 | ---------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| **`apps/api`** (`@brandblitz/api`)                         | `@brandblitz/config`, `@brandblitz/stellar`, `@brandblitz/storage` | Config constants (`PERMISSIONS_POLICY_HEADER`), Stellar SDK helpers (`payout`, `deposit`, `muxed accounts`), S3/MinIO storage + image optimisation | [`apps/api/package.json`](../../apps/api/package.json)                         |
-| **`apps/web`** (`@brandblitz/web`)                         | `@brandblitz/config`                                               | Shared config (Permissions-Policy header, etc.)                                                                                                    | [`apps/web/package.json`](../../apps/web/package.json)                         |
-| **`apps/deposit-monitor`** (`@brandblitz/deposit-monitor`) | `@brandblitz/stellar`                                              | Stellar deposit detection (`getEvents`) via Soroban RPC                                                                                            | [`apps/deposit-monitor/package.json`](../../apps/deposit-monitor/package.json) |
-| **`packages/stellar`** (`@brandblitz/stellar`)             | _(none)_ — leaf package                                            | Exports Horizon/Soroban clients, payout, deposit, accounts, constants                                                                              | [`packages/stellar/package.json`](../../packages/stellar/package.json)         |
-| **`packages/storage`** (`@brandblitz/storage`)             | _(none)_ — leaf package                                            | S3 client + `sharp` WebP optimisation                                                                                                              | [`packages/storage/package.json`](../../packages/storage/package.json)         |
-| **`packages/config`** (`@brandblitz/config`)               | _(none)_ — leaf package                                            | Shared constants, no external package deps                                                                                                         | [`packages/config/package.json`](../../packages/config/package.json)           |
+| **`apps/api`** (`@contistell-BrandBlitz/api`)                         | `@contistell-BrandBlitz/config`, `@contistell-BrandBlitz/stellar`, `@contistell-BrandBlitz/storage` | Config constants (`PERMISSIONS_POLICY_HEADER`), Stellar SDK helpers (`payout`, `deposit`, `muxed accounts`), S3/MinIO storage + image optimisation | [`apps/api/package.json`](../../apps/api/package.json)                         |
+| **`apps/web`** (`@contistell-BrandBlitz/web`)                         | `@contistell-BrandBlitz/config`                                               | Shared config (Permissions-Policy header, etc.)                                                                                                    | [`apps/web/package.json`](../../apps/web/package.json)                         |
+| **`apps/deposit-monitor`** (`@contistell-BrandBlitz/deposit-monitor`) | `@contistell-BrandBlitz/stellar`                                              | Stellar deposit detection (`getEvents`) via Soroban RPC                                                                                            | [`apps/deposit-monitor/package.json`](../../apps/deposit-monitor/package.json) |
+| **`packages/stellar`** (`@contistell-BrandBlitz/stellar`)             | _(none)_ — leaf package                                            | Exports Horizon/Soroban clients, payout, deposit, accounts, constants                                                                              | [`packages/stellar/package.json`](../../packages/stellar/package.json)         |
+| **`packages/storage`** (`@contistell-BrandBlitz/storage`)             | _(none)_ — leaf package                                            | S3 client + `sharp` WebP optimisation                                                                                                              | [`packages/storage/package.json`](../../packages/storage/package.json)         |
+| **`packages/config`** (`@contistell-BrandBlitz/config`)               | _(none)_ — leaf package                                            | Shared constants, no external package deps                                                                                                         | [`packages/config/package.json`](../../packages/config/package.json)           |
 
 > **Verified 2026-09-23:** table generated manually against `apps/*/package.json` and
-> `packages/*/package.json`; no other `@brandblitz/*` dependencies exist.
+> `packages/*/package.json`; no other `@contistell-BrandBlitz/*` dependencies exist.
 
 ## Impact radius
 
@@ -50,9 +50,9 @@ packages/storage ───→ apps/api
 ```
 
 - **Changing `packages/stellar`** affects **`apps/api` and `apps/deposit-monitor` specifically.**
-  Both workspaces import `@brandblitz/stellar` (`apps/api` for payouts + deposits,
-  `apps/deposit-monitor` for deposit polling). Run `pnpm --filter @brandblitz/api test`
-  and `pnpm --filter @brandblitz/deposit-monitor test` (or `turbo run test --filter=@brandblitz/stellar...`)
+  Both workspaces import `@contistell-BrandBlitz/stellar` (`apps/api` for payouts + deposits,
+  `apps/deposit-monitor` for deposit polling). Run `pnpm --filter @contistell-BrandBlitz/api test`
+  and `pnpm --filter @contistell-BrandBlitz/deposit-monitor test` (or `turbo run test --filter=@contistell-BrandBlitz/stellar...`)
   to cover the impact radius. The downstream `^build` edge in `turbo.json` ensures
   `packages/stellar` builds before those apps in CI.
 
@@ -64,13 +64,13 @@ packages/storage ───→ apps/api
 
 ```bash
 # List all internal deps
-grep -R '"@brandblitz' apps/*/package.json packages/*/package.json
+grep -R '"@contistell-BrandBlitz' apps/*/package.json packages/*/package.json
 
 # Or via pnpm
-pnpm ls --depth=Infinity | grep brandblitz
+pnpm ls --depth=Infinity | grep contistell-BrandBlitz
 
 # Turbo dry-run shows the build order
 pnpm turbo run build --dry-run
 ```
 
-Update this file when adding a new workspace or a new `@brandblitz/*` dependency.
+Update this file when adding a new workspace or a new `@contistell-BrandBlitz/*` dependency.

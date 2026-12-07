@@ -1,4 +1,4 @@
-//! BrandBlitz escrow contract.
+//! contistell-BrandBlitz escrow contract.
 //!
 //! Every accumulation of admin- or depositor-supplied `i128` values uses
 //! explicit `checked_add` and returns [`ContractError::BalanceOverflow`] on
@@ -59,7 +59,7 @@ pub struct EscrowContract;
 #[contractimpl]
 impl EscrowContract {
     /// Initialize the escrow.
-    /// - `admin`    : the BrandBlitz hot-wallet address authorised to settle/refund
+    /// - `admin`    : the contistell-BrandBlitz hot-wallet address authorised to settle/refund
     /// - `token`    : the USDC SAC contract address on this network
     /// - `memo`     : unique challenge memo so Horizon events can be correlated
     ///

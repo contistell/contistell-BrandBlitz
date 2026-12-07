@@ -1,6 +1,6 @@
 # API Scale Investigation Plan
 
-This runbook covers the four API performance investigations assigned around BrandBlitz user, profile, earnings, and brand onboarding traffic. It pairs the endpoint list with a lightweight probe script so maintainers can capture repeatable numbers before deciding whether to add indexes, pagination, caching, or request queueing.
+This runbook covers the four API performance investigations assigned around contistell-BrandBlitz user, profile, earnings, and brand onboarding traffic. It pairs the endpoint list with a lightweight probe script so maintainers can capture repeatable numbers before deciding whether to add indexes, pagination, caching, or request queueing.
 
 ## Scope
 

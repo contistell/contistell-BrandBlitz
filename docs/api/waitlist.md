@@ -1,6 +1,6 @@
 # Waitlist API
 
-The waitlist API lets users join the BrandBlitz waitlist and track their live position in line.
+The waitlist API lets users join the contistell-BrandBlitz waitlist and track their live position in line.
 
 ## POST /waitlist
 
@@ -20,7 +20,7 @@ Protected by `waitlistLimiter`: **5 requests per hour per IP**. Exceeding this r
 ### Example Request
 
 ```bash
-curl -X POST https://api.brandblitz.io/waitlist \
+curl -X POST https://api.contistell-BrandBlitz.io/waitlist \
   -H "Content-Type: application/json" \
   -d '{"email": "alex@example.com", "referral_code": "ABC123"}'
 ```
@@ -67,7 +67,7 @@ Protected by `apiLimiter`: dynamic rate limit per user/IP over a 15-minute windo
 ### Example Request
 
 ```bash
-curl https://api.brandblitz.io/waitlist/6f1c2c1e-2f5b-4d1a-9b7e-0d3c2b1a0f9e/position
+curl https://api.contistell-BrandBlitz.io/waitlist/6f1c2c1e-2f5b-4d1a-9b7e-0d3c2b1a0f9e/position
 ```
 
 ### Response

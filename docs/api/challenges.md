@@ -79,7 +79,7 @@ When no filters are applied, results are cached for 10 seconds. The response inc
 **Deprecation:** If the legacy `offset` parameter is used, the response includes:
 
 - `Deprecation: offset` header
-- `Link: <https://docs.api.brandblitz.com/pagination>; rel="deprecation"` header
+- `Link: <https://docs.api.contistell-BrandBlitz.com/pagination>; rel="deprecation"` header
 
 ---
 

@@ -1,6 +1,6 @@
 # Anti-Cheat Policy
 
-This document outlines the rules and enforcement tiers for BrandBlitz anti-cheat systems.
+This document outlines the rules and enforcement tiers for contistell-BrandBlitz anti-cheat systems.
 
 ## 1. Detection Signals
 
@@ -27,6 +27,6 @@ Activities meeting "Warning" thresholds are allowed to complete. However:
 
 ## 3. Payout Eligibility
 
-BrandBlitz strictly pays out only for "Clean" sessions. A session is eligible for a portion of the challenge pool ONLY IF it has zero associated fraud flags.
+contistell-BrandBlitz strictly pays out only for "Clean" sessions. A session is eligible for a portion of the challenge pool ONLY IF it has zero associated fraud flags.
 
 The worker process checks for the existence of any entries in the `fraud_flags` table for a given `session_id` before processing payouts.

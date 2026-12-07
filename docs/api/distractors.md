@@ -2,7 +2,7 @@
 
 ## What is a distractor?
 
-In a BrandBlitz challenge round, a player is shown a question and must pick the correct
+In a contistell-BrandBlitz challenge round, a player is shown a question and must pick the correct
 brand out of several options. The **correct answer** is the brand the challenge is
 actually about; the **distractors** are the incorrect answer options shown alongside it.
 
@@ -47,7 +47,7 @@ not accept unauthenticated requests.
     {
       "id": "6f1a9e2c-1234-4a3b-9c9d-abcdef123456",
       "name": "Northwind Traders",
-      "logo_url": "https://cdn.brandblitz.io/logos/northwind.webp"
+      "logo_url": "https://cdn.contistell-BrandBlitz.io/logos/northwind.webp"
     },
     {
       "id": "8e2b7f11-5678-4c1d-9e0f-fedcba654321",
@@ -88,7 +88,7 @@ brands the player has already seen as distractors in a prior round).
 ```bash
 curl -s \
   -H "Authorization: Bearer $TOKEN" \
-  https://api.brandblitz.io/brands/6f1a9e2c-1234-4a3b-9c9d-abcdef123456/distractors | jq .
+  https://api.contistell-BrandBlitz.io/brands/6f1a9e2c-1234-4a3b-9c9d-abcdef123456/distractors | jq .
 ```
 
 ## See also

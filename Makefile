@@ -1,4 +1,4 @@
-# BrandBlitz — common local dev workflows.
+# contistell-BrandBlitz — common local dev workflows.
 #
 # Each target is a thin wrapper around an existing pnpm script or docker
 # compose service sequence; no logic is duplicated here. Raw equivalents are
@@ -14,12 +14,12 @@ help: ## Show this help
 
 # Start local development end-to-end:
 #   1. infra containers (postgres, redis, minio + bucket bootstrap) — waits for healthchecks
-#   2. pending API migrations — wraps apps/api/scripts/migrate.ts via `pnpm --filter @brandblitz/api migrate`
+#   2. pending API migrations — wraps apps/api/scripts/migrate.ts via `pnpm --filter @contistell-BrandBlitz/api migrate`
 #   3. all workspace dev servers — `pnpm dev` (Turborepo)
 dev: ## Start infra, apply migrations, run all dev servers
 	docker compose up -d --wait postgres redis minio
 	docker compose run --rm minio-setup
-	pnpm --filter @brandblitz/api migrate
+	pnpm --filter @contistell-BrandBlitz/api migrate
 	pnpm dev
 
 # Fully reset the local database: drops and recreates the schema, then
@@ -32,7 +32,7 @@ reset-db: ## Drop, recreate, and re-migrate the local database
 # Idempotent by default; pass SEED_FLAGS="-- --reset" to truncate all seed-*
 # fixture rows first (see apps/api/scripts/seed.ts and README Quick Start).
 seed: ## Seed local fixtures (SEED_FLAGS="-- --reset" wipes first)
-	pnpm --filter @brandblitz/api seed $(SEED_FLAGS)
+	pnpm --filter @contistell-BrandBlitz/api seed $(SEED_FLAGS)
 
 # Run the full unit/integration test suite (vitest, monorepo root config).
 test: ## Run all tests

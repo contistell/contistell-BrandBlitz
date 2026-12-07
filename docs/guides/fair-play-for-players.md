@@ -1,13 +1,13 @@
 # Fair Play for Players
 
-A plain-language summary of how BrandBlitz keeps challenges fair, what happens if your session gets flagged, and what to do if you think a flag was a mistake.
+A plain-language summary of how contistell-BrandBlitz keeps challenges fair, what happens if your session gets flagged, and what to do if you think a flag was a mistake.
 
 > This guide is the player-friendly version of the internal
 > [ANTI-CHEAT-POLICY.md](../../ANTI-CHEAT-POLICY.md), which has the full technical detail.
 
 ## Why We Check for Fair Play
 
-BrandBlitz pays real USDC from real prize pools. To protect the pool for honest players, every answer is checked server-side for signs of automation or abuse. You don't need to do anything special to pass these checks — playing normally always qualifies.
+contistell-BrandBlitz pays real USDC from real prize pools. To protect the pool for honest players, every answer is checked server-side for signs of automation or abuse. You don't need to do anything special to pass these checks — playing normally always qualifies.
 
 ## What Gets Checked
 
@@ -47,7 +47,7 @@ Your other sessions are unaffected: only the flagged session loses payout eligib
 If you believe your session was flagged in error:
 
 1. Gather details: the challenge name, roughly when you played, and your username.
-2. Contact support through the in-app **Report** button (available while playing a challenge) or open an issue on the [BrandBlitz GitHub repository](https://github.com/privexlabs/BrandBlitz/issues).
+2. Contact support through the in-app **Report** button (available while playing a challenge) or open an issue on the [contistell-BrandBlitz GitHub repository](https://github.com/contistell/contistell-BrandBlitz/issues).
 3. Include your username and challenge details so the session can be located and reviewed.
 
 Flag decisions are reviewable — legitimate network hiccups or device sharing (e.g. a family computer) can be investigated and corrected.

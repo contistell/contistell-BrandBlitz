@@ -1,6 +1,6 @@
 # Rate Limits and API Errors
 
-BrandBlitz uses application-layer rate limits in `apps/api/src/middleware/rate-limit.ts`. Authenticated requests are usually keyed by JWT `sub`; public or pre-authentication flows are keyed by IP or another route-specific identifier.
+contistell-BrandBlitz uses application-layer rate limits in `apps/api/src/middleware/rate-limit.ts`. Authenticated requests are usually keyed by JWT `sub`; public or pre-authentication flows are keyed by IP or another route-specific identifier.
 
 ## Limiters
 

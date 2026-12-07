@@ -11,7 +11,7 @@ importers:
       '@axe-core/playwright':
         specifier: 4.10.2
         version: 4.10.2(playwright-core@1.51.1)
-      '@brandblitz/config':
+      '@contistell-BrandBlitz/config':
         specifier: workspace:*
         version: link:packages/config
       '@playwright/test':
@@ -59,13 +59,13 @@ importers:
       '@aws-sdk/s3-request-presigner':
         specifier: 3.1019.0
         version: 3.1019.0
-      '@brandblitz/config':
+      '@contistell-BrandBlitz/config':
         specifier: workspace:*
         version: link:../../packages/config
-      '@brandblitz/stellar':
+      '@contistell-BrandBlitz/stellar':
         specifier: workspace:*
         version: link:../../packages/stellar
-      '@brandblitz/storage':
+      '@contistell-BrandBlitz/storage':
         specifier: workspace:*
         version: link:../../packages/storage
       '@fingerprintjs/fingerprintjs-pro':
@@ -198,7 +198,7 @@ importers:
 
   apps/deposit-monitor:
     dependencies:
-      '@brandblitz/stellar':
+      '@contistell-BrandBlitz/stellar':
         specifier: workspace:*
         version: link:../../packages/stellar
       ioredis:
@@ -229,7 +229,7 @@ importers:
 
   apps/web:
     dependencies:
-      '@brandblitz/config':
+      '@contistell-BrandBlitz/config':
         specifier: workspace:*
         version: link:../../packages/config
       '@fingerprintjs/fingerprintjs-pro-react':
@@ -290,7 +290,7 @@ importers:
         specifier: 4.3.6
         version: 4.3.6
     devDependencies:
-      '@brandblitz/stellar':
+      '@contistell-BrandBlitz/stellar':
         specifier: workspace:*
         version: link:../../packages/stellar
       '@next/bundle-analyzer':

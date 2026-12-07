@@ -27,7 +27,7 @@ Cross-challenge leaderboard. Aggregates top scores across the 10 most recent act
 ### Example Request
 
 ```bash
-curl https://api.brandblitz.io/leaderboard/global?limit=10
+curl https://api.contistell-BrandBlitz.io/leaderboard/global?limit=10
 ```
 
 ### Response
@@ -42,7 +42,7 @@ curl https://api.brandblitz.io/leaderboard/global?limit=10
       "username": "blitzmaster",
       "displayName": "Alex R.",
       "league": "gold",
-      "avatarUrl": "https://assets.brandblitz.io/avatars/u0a8...png",
+      "avatarUrl": "https://assets.contistell-BrandBlitz.io/avatars/u0a8...png",
       "totalScore": 450,
       "totalEarned": 12.5
     }
@@ -70,7 +70,7 @@ Paginated leaderboard for a single challenge. Returns up to 100 sessions per pag
 ### Example Request
 
 ```bash
-curl https://api.brandblitz.io/leaderboard/c0a80001-...?limit=10
+curl https://api.contistell-BrandBlitz.io/leaderboard/c0a80001-...?limit=10
 ```
 
 ### Response
@@ -84,7 +84,7 @@ curl https://api.brandblitz.io/leaderboard/c0a80001-...?limit=10
       "username": "blitzmaster",
       "displayName": "Alex R.",
       "league": "gold",
-      "avatarUrl": "https://assets.brandblitz.io/avatars/u0a8...png",
+      "avatarUrl": "https://assets.contistell-BrandBlitz.io/avatars/u0a8...png",
       "totalScore": 450,
       "totalEarned": 12.50
     }
@@ -112,7 +112,7 @@ Streams the full challenge leaderboard as a CSV file (no pagination).
 ### Example Request
 
 ```bash
-curl -o leaderboard.csv https://api.brandblitz.io/leaderboard/c0a80001-.../export.csv
+curl -o leaderboard.csv https://api.contistell-BrandBlitz.io/leaderboard/c0a80001-.../export.csv
 ```
 
 ### Response
@@ -144,7 +144,7 @@ Server-Sent Events (SSE) endpoint. Pushes leaderboard snapshots at a configurabl
 ### Example — Streaming with curl
 
 ```bash
-curl -N https://api.brandblitz.io/leaderboard/stream?challengeId=c0a80001-...&intervalMs=3000
+curl -N https://api.contistell-BrandBlitz.io/leaderboard/stream?challengeId=c0a80001-...&intervalMs=3000
 ```
 
 ### SSE Event Format
@@ -163,7 +163,7 @@ Each snapshot is a `message` event with a JSON payload:
       "username": "blitzmaster",
       "displayName": "Alex R.",
       "league": "gold",
-      "avatarUrl": "https://assets.brandblitz.io/avatars/u0a8...png",
+      "avatarUrl": "https://assets.contistell-BrandBlitz.io/avatars/u0a8...png",
       "totalScore": 450,
       "totalEarned": 12.5,
       "endedAt": "2026-08-25T14:00:00.000Z"
@@ -185,7 +185,7 @@ Each snapshot is a `message` event with a JSON payload:
       "username": "blitzmaster",
       "displayName": "Alex R.",
       "league": "gold",
-      "avatarUrl": "https://assets.brandblitz.io/avatars/u0a8...png",
+      "avatarUrl": "https://assets.contistell-BrandBlitz.io/avatars/u0a8...png",
       "totalScore": 450,
       "totalEarned": 12.5
     }

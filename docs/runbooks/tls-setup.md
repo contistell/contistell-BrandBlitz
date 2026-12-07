@@ -1,6 +1,6 @@
 # TLS / HTTPS Setup
 
-BrandBlitz enforces HTTPS in production. The nginx reverse proxy terminates TLS and forwards plain HTTP to the internal services.
+contistell-BrandBlitz enforces HTTPS in production. The nginx reverse proxy terminates TLS and forwards plain HTTP to the internal services.
 
 ## Expected nginx prod config
 
@@ -23,7 +23,7 @@ Place your TLS certificate and key at:
 Check that the referral attribution cookie (`ref`) has `Secure`, `HttpOnly`, and `SameSite=Strict` set:
 
 ```bash
-curl -sI https://brandblitz.app | grep -i set-cookie
+curl -sI https://contistell-BrandBlitz.app | grep -i set-cookie
 ```
 
 Expected output should include a line like:

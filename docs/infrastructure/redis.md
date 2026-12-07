@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz runs a single Redis 7 instance that is shared by:
+contistell-BrandBlitz runs a single Redis 7 instance that is shared by:
 
 - **BullMQ** — payout and league job queues
 - **Rate-limit counters** — sliding-window counters set with short TTLs

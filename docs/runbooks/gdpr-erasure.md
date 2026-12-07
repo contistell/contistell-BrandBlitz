@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz supports the GDPR right to erasure (Article 17) via a two-step pseudonymisation process. User identity (PII) is wiped, while financial and fraud records are retained for regulatory compliance (Article 17(3)(b)).
+contistell-BrandBlitz supports the GDPR right to erasure (Article 17) via a two-step pseudonymisation process. User identity (PII) is wiped, while financial and fraud records are retained for regulatory compliance (Article 17(3)(b)).
 
 ---
 

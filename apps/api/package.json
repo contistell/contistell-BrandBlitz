@@ -1,5 +1,5 @@
 {
-  "name": "@brandblitz/api",
+  "name": "@contistell-BrandBlitz/api",
   "version": "1.0.0",
   "private": true,
   "engines": {
@@ -31,9 +31,9 @@
   "dependencies": {
     "@aws-sdk/client-s3": "3.1019.0",
     "@aws-sdk/s3-request-presigner": "3.1019.0",
-    "@brandblitz/config": "workspace:*",
-    "@brandblitz/stellar": "workspace:*",
-    "@brandblitz/storage": "workspace:*",
+    "@contistell-BrandBlitz/config": "workspace:*",
+    "@contistell-BrandBlitz/stellar": "workspace:*",
+    "@contistell-BrandBlitz/storage": "workspace:*",
     "@fingerprintjs/fingerprintjs-pro": "3.12.9",
     "@napi-rs/canvas": "0.1.97",
     "@stellar/stellar-sdk": "14.6.1",

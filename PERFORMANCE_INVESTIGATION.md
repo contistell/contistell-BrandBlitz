@@ -2,7 +2,7 @@
 
 ## Overview
 
-This report documents the performance investigation of four critical BrandBlitz Stellar integration areas under production load scenarios. The investigation identifies scaling bottlenecks and recommends mitigations.
+This report documents the performance investigation of four critical contistell-BrandBlitz Stellar integration areas under production load scenarios. The investigation identifies scaling bottlenecks and recommends mitigations.
 
 ---
 

@@ -18,7 +18,7 @@ Returns the 50 most recent notifications for the authenticated user, ordered new
 #### Request
 
 ```bash
-curl https://api.brandblitz.io/users/me/notifications \
+curl https://api.contistell-BrandBlitz.io/users/me/notifications \
   -H "Authorization: Bearer <access_token>"
 ```
 
@@ -89,7 +89,7 @@ Marks a single notification as read. Idempotent — calling on an already-read n
 
 ```bash
 curl -X PATCH \
-  https://api.brandblitz.io/users/me/notifications/3fa85f64-5717-4562-b3fc-2c963f66afa6/read \
+  https://api.contistell-BrandBlitz.io/users/me/notifications/3fa85f64-5717-4562-b3fc-2c963f66afa6/read \
   -H "Authorization: Bearer <access_token>"
 ```
 
@@ -116,7 +116,7 @@ Marks **all** unread notifications for the authenticated user as read in a singl
 
 ```bash
 curl -X PATCH \
-  https://api.brandblitz.io/users/me/notifications/read-all \
+  https://api.contistell-BrandBlitz.io/users/me/notifications/read-all \
   -H "Authorization: Bearer <access_token>"
 ```
 

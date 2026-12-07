@@ -1,6 +1,6 @@
 # Webhooks
 
-BrandBlitz uses webhooks to deliver events from the deposit monitor and other asynchronous services. This guide covers the webhook contract, security, rate limiting, and retry semantics for integrators.
+contistell-BrandBlitz uses webhooks to deliver events from the deposit monitor and other asynchronous services. This guide covers the webhook contract, security, rate limiting, and retry semantics for integrators.
 
 ## Stellar Deposit Webhook
 

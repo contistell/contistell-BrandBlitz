@@ -1,4 +1,4 @@
--- BrandBlitz Database Schema
+-- contistell-BrandBlitz Database Schema
 -- PostgreSQL 17
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";

@@ -30,7 +30,7 @@ const BASE_URL = (__ENV.BASE_URL || "http://localhost:3001").replace(/\/$/, "");
 const FIXTURE_PATH = __ENV.FIXTURE || "./.data/fixture.json";
 const RATE = Number(__ENV.LOADTEST_RATE || 5); // new players per second
 const DURATION = __ENV.LOADTEST_DURATION || "60s";
-const WARMUP_SECONDS = Number(__ENV.WARMUP_SECONDS || 20); // WARMUP_MIN_SECONDS in @brandblitz/stellar
+const WARMUP_SECONDS = Number(__ENV.WARMUP_SECONDS || 20); // WARMUP_MIN_SECONDS in @contistell-BrandBlitz/stellar
 const SUMMARY_PATH = __ENV.SUMMARY_PATH || "tests/load/.data/summary.json";
 
 const fixture = new SharedArray("fixture", () => [JSON.parse(open(FIXTURE_PATH))]);
@@ -216,7 +216,7 @@ export function handleSummary(data) {
 
   const text = [
     "",
-    "BrandBlitz load test: challenge-play → session-submit",
+    "contistell-BrandBlitz load test: challenge-play → session-submit",
     `target: ${BASE_URL}   rate: ${RATE}/s   duration: ${DURATION}`,
     "",
     header,

@@ -48,8 +48,8 @@ The `Challenge` object passed to `WarmupPhase` may contain any combination of th
 1. Update the value in `packages/stellar/src/constants.ts`.
 2. Update the matching copy in `apps/web/src/components/game/constants.ts`.
 3. Update the rows in the table above.
-4. Run the parity test: `pnpm --filter @brandblitz/web test -- src/components/game/constants.test.ts`.
-5. Re-run the full Vitest suite (`pnpm --filter @brandblitz/web test`) and Playwright (`pnpm e2e`) — the warmup and round tests check the exact values.
+4. Run the parity test: `pnpm --filter @contistell-BrandBlitz/web test -- src/components/game/constants.test.ts`.
+5. Re-run the full Vitest suite (`pnpm --filter @contistell-BrandBlitz/web test`) and Playwright (`pnpm e2e`) — the warmup and round tests check the exact values.
 
 ---
 

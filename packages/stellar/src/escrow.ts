@@ -77,7 +77,7 @@ export class EscrowClient {
    * Authorization: the contract's `initialize` does not call `require_auth`, so no
    * authorization entry is attached. The signer only pays the fee.
    *
-   * @param admin - BrandBlitz hot-wallet address (authorized to settle/refund)
+   * @param admin - contistell-BrandBlitz hot-wallet address (authorized to settle/refund)
    * @param usdcTokenAddress - USDC SAC contract address on this network
    * @param memo - Challenge ID (unique identifier for this escrow)
    * @param signerSecret - Hot-wallet secret key for signing

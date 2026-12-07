@@ -97,7 +97,7 @@ Zod's `.merge()`:
 
 ```typescript
 // apps/deposit-monitor/src/config.ts
-import { sharedEnvSchema, redactSecrets } from "@brandblitz/config";
+import { sharedEnvSchema, redactSecrets } from "@contistell-BrandBlitz/config";
 
 const configSchema = sharedEnvSchema.merge(
   z.object({
@@ -114,7 +114,7 @@ const configSchema = sharedEnvSchema.merge(
 
 ```typescript
 // apps/api/src/lib/config-schema.ts
-import { sharedEnvSchema } from "@brandblitz/config";
+import { sharedEnvSchema } from "@contistell-BrandBlitz/config";
 
 export const configSchema = sharedEnvSchema.merge(
   z.object({

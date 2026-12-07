@@ -1,6 +1,6 @@
 # Load testing
 
-BrandBlitz has one k6 load test. It drives the competitive
+contistell-BrandBlitz has one k6 load test. It drives the competitive
 **challenge-play → session-submit** path with many concurrent players and
 reports p50/p95/p99 latency per endpoint plus the overall error rate
 (issue #958). Its results back the resource limits in
@@ -53,12 +53,12 @@ and the API's usual environment variables (`.env`).
 ```bash
 # 1. A throwaway database. Never point this at a database you care about.
 createdb brandblitz_loadtest
-DATABASE_URL=postgresql://brandblitz:brandblitz_dev@localhost:5432/brandblitz_loadtest \
+DATABASE_URL=postgresql://contistell-BrandBlitz:brandblitz_dev@localhost:5432/brandblitz_loadtest \
   scripts/perf/prepare-loadtest-db.sh
 
 # 2. Start the API against that database, in production mode so logging and
 #    middleware match what ships.
-NODE_ENV=production DATABASE_URL=... pnpm --filter @brandblitz/api exec tsx src/index.ts
+NODE_ENV=production DATABASE_URL=... pnpm --filter @contistell-BrandBlitz/api exec tsx src/index.ts
 
 # 3. Seed players. You need about rate × seconds × 1.1 of them.
 #    Access tokens expire after 15 minutes, so seed right before each run.
@@ -74,7 +74,7 @@ To reproduce the resource limits, constrain the API the way Compose does.
 For example, run it with `taskset -c 0` for one CPU, or run the Compose
 `api` service and point `BASE_URL` at it.
 
-Why not `pnpm --filter @brandblitz/api migrate`? On a fresh database the
+Why not `pnpm --filter @contistell-BrandBlitz/api migrate`? On a fresh database the
 runner sorts migration files as strings, so `00012-…` runs before `0007-…`
 and fails. The API also reads tables (for example `challenge_variants`) that
 only the root `migrations/` directory creates, and the runner never applies
@@ -105,7 +105,7 @@ NAT or proxy IP shares one 200-request bucket.
 | `BASE_URL`          | `http://localhost:3001`         | API origin. Behind nginx, use `http://localhost/api`.                           |
 | `LOADTEST_RATE`     | `5`                             | New players per second                                                          |
 | `LOADTEST_DURATION` | `60s`                           | Arrival window (`s`, `m` or `h`). Sessions still in flight get up to 40 s more. |
-| `WARMUP_SECONDS`    | `20`                            | Must match `WARMUP_MIN_SECONDS` in `@brandblitz/stellar`                        |
+| `WARMUP_SECONDS`    | `20`                            | Must match `WARMUP_MIN_SECONDS` in `@contistell-BrandBlitz/stellar`                        |
 | `FIXTURE`           | `./.data/fixture.json`          | Seed output, relative to `tests/load/`                                          |
 | `SUMMARY_PATH`      | `tests/load/.data/summary.json` | Full k6 JSON summary                                                            |
 | `LOADTEST_USERS`    | `330`                           | Seed size when `--users` is not given                                           |
@@ -126,7 +126,7 @@ The `tests/load/.data/` directory is gitignored. It holds live access tokens.
 k6 prints a table like this, then exits non-zero if any threshold is breached:
 
 ```text
-BrandBlitz load test: challenge-play → session-submit
+contistell-BrandBlitz load test: challenge-play → session-submit
 target: http://localhost:3001   rate: 5/s   duration: 60s
 
 endpoint                count        p50        p95        p99        max

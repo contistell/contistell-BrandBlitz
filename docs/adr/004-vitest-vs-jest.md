@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-BrandBlitz's TypeScript surfaces (API, web, internal packages) need
+contistell-BrandBlitz's TypeScript surfaces (API, web, internal packages) need
 a unit-test framework. Jest is the legacy default in the broader
 ecosystem, but it's increasingly painful in repos with:
 

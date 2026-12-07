@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
-import * as stellar from "@brandblitz/stellar";
-import { EscrowClient, type EscrowConfig, type EscrowRecipient } from "@brandblitz/stellar";
+import * as stellar from "@contistell-BrandBlitz/stellar";
+import { EscrowClient, type EscrowConfig, type EscrowRecipient } from "@contistell-BrandBlitz/stellar";
 import { EscrowClient as DeepEscrowClient } from "./escrow";
 
-describe("@brandblitz/stellar package root", () => {
+describe("@contistell-BrandBlitz/stellar package root", () => {
   it("exports EscrowClient from the package root", () => {
     expect(typeof stellar.EscrowClient).toBe("function");
     expect(EscrowClient).toBe(DeepEscrowClient);

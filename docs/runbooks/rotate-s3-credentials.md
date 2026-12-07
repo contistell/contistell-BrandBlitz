@@ -33,7 +33,7 @@ printf '%s' "$NEW_SECRET" | docker secret create s3_secret_key -
 2. **Update MinIO via the mc CLI:**
 
    ```bash
-   mc alias set prod https://s3.brandblitz.io $MINIO_ROOT_USER $OLD_SECRET
+   mc alias set prod https://s3.contistell-BrandBlitz.io $MINIO_ROOT_USER $OLD_SECRET
    mc admin user add prod brandblitz_svc "$NEW_SECRET"
    mc admin policy attach prod readwrite --user brandblitz_svc
    ```
@@ -58,7 +58,7 @@ printf '%s' "$NEW_SECRET" | docker secret create s3_secret_key -
 
    ```bash
    docker service ls
-   curl -f https://brandblitz.io/api/health
+   curl -f https://contistell-BrandBlitz.io/api/health
    ```
 
 5. **Revoke the old MinIO user** (if you created a service account in step 2):

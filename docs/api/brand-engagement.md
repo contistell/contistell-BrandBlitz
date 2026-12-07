@@ -163,10 +163,10 @@ The new PostgreSQL integration suite creates and drops its own schema using
 an isolated local database, then run:
 
 ```bash
-pnpm exec vitest run --project @brandblitz/api apps/api/src/routes/brand-engagement.integration.test.ts
-pnpm exec vitest run --project @brandblitz/web apps/web/src/components/challenge/brand-engagement.test.tsx
-pnpm --filter @brandblitz/api migrate:lint
-pnpm --filter @brandblitz/api gen:openapi
+pnpm exec vitest run --project @contistell-BrandBlitz/api apps/api/src/routes/brand-engagement.integration.test.ts
+pnpm exec vitest run --project @contistell-BrandBlitz/web apps/web/src/components/challenge/brand-engagement.test.tsx
+pnpm --filter @contistell-BrandBlitz/api migrate:lint
+pnpm --filter @contistell-BrandBlitz/api gen:openapi
 ```
 
 The database tests exercise capacity races, idempotent retries, audit rollback,

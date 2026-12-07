@@ -72,7 +72,7 @@ apps/payout-worker/
 ```
 
 - `packages/stellar/src/payout.ts` is already a shared package — it moves with no
-  import-path change for either consumer, same as `@brandblitz/stellar` is already
+  import-path change for either consumer, same as `@contistell-BrandBlitz/stellar` is already
   shared between `apps/api` and `apps/deposit-monitor` today.
 - `payout.processor.ts`'s BullMQ `Worker` setup moves into `apps/payout-worker/src/
 index.ts`, unchanged in shape — it already just needs a Redis connection, which the

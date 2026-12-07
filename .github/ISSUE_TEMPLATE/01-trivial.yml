@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing! Trivial changes are small, low-risk improvements that help polish the BrandBlitz codebase.
+        Thanks for contributing! Trivial changes are small, low-risk improvements that help polish the contistell-BrandBlitz codebase.
   - type: textarea
     id: description
     attributes:

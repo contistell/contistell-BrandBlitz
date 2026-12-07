@@ -3,8 +3,8 @@ services:
     image: postgres:17-alpine
     profiles: ["infra"]
     environment:
-      POSTGRES_DB: brandblitz
-      POSTGRES_USER: brandblitz
+      POSTGRES_DB: contistell-BrandBlitz
+      POSTGRES_USER: contistell-BrandBlitz
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-brandblitz_dev}
     volumes:
       - postgres_data:/var/lib/postgresql/data
@@ -16,7 +16,7 @@ services:
       - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
       - ./apps/api/migrations:/docker-entrypoint-initdb.d/apps/api/migrations:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U brandblitz -d brandblitz"]
+      test: ["CMD-SHELL", "pg_isready -U contistell-BrandBlitz -d contistell-BrandBlitz"]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -92,7 +92,7 @@ services:
     environment:
       NODE_ENV: ${NODE_ENV}
       PORT: 3001
-      DATABASE_URL: postgresql://brandblitz:${POSTGRES_PASSWORD:-brandblitz_dev}@postgres:5432/brandblitz
+      DATABASE_URL: postgresql://contistell-BrandBlitz:${POSTGRES_PASSWORD:-brandblitz_dev}@postgres:contistell/contistell-BrandBlitz
       REDIS_URL: redis://redis:6379
       JWT_SECRET: ${JWT_SECRET}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
@@ -148,7 +148,7 @@ services:
           memory: 512M
     environment:
       NODE_ENV: ${NODE_ENV}
-      DATABASE_URL: postgresql://brandblitz:${POSTGRES_PASSWORD:-brandblitz_dev}@postgres:5432/brandblitz
+      DATABASE_URL: postgresql://contistell-BrandBlitz:${POSTGRES_PASSWORD:-brandblitz_dev}@postgres:contistell/contistell-BrandBlitz
       REDIS_URL: redis://redis:6379
       STELLAR_NETWORK: ${STELLAR_NETWORK:-testnet}
       STELLAR_HORIZON_URL: ${STELLAR_HORIZON_URL:-https://horizon-testnet.stellar.org}

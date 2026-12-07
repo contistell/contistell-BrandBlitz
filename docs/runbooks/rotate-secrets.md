@@ -1,6 +1,6 @@
 # Runbook: Secret Rotation
 
-This is the single source of truth for rotating BrandBlitz secrets. It
+This is the single source of truth for rotating contistell-BrandBlitz secrets. It
 replaces the former `secrets-rotation.md`, which used different env var names
 and cadences (#952).
 
@@ -88,7 +88,7 @@ tokens signed with the _old_ secret are still accepted while
 5. Verify:
 
    ```bash
-   curl -f https://brandblitz.io/api/health
+   curl -f https://contistell-BrandBlitz.io/api/health
    # Check sign-in and token refresh in staging first.
    ```
 
@@ -139,7 +139,7 @@ wallet needs topping up.
 ## 3. Google OAuth client secret (`GOOGLE_CLIENT_SECRET`)
 
 1. Open [Google Cloud Console, APIs & Services, Credentials](https://console.cloud.google.com/apis/credentials).
-2. Select the BrandBlitz OAuth 2.0 client.
+2. Select the contistell-BrandBlitz OAuth 2.0 client.
 3. Add a new secret and copy the value (Google shows it once).
 4. Update `GOOGLE_CLIENT_SECRET` in the secret store.
 5. Redeploy the API and web apps.
@@ -196,13 +196,13 @@ Rollback: restore the old value in both services (and the DB row) and redeploy.
 1. Set a new password on the app role:
 
    ```sql
-   ALTER ROLE brandblitz WITH PASSWORD '<new-password>';
+   ALTER ROLE contistell-BrandBlitz WITH PASSWORD '<new-password>';
    ```
 
    Postgres keeps one password per role, so existing pooled connections keep
    working but new ones need the new value. Move fast through the next step.
 
-2. Test it: `psql "postgresql://brandblitz:<new-password>@<host>:5432/brandblitz" -c "SELECT 1"`.
+2. Test it: `psql "postgresql://contistell-BrandBlitz:<new-password>@<host>:contistell/contistell-BrandBlitz" -c "SELECT 1"`.
 3. Update `DATABASE_URL` for the API and deposit-monitor, then redeploy both.
 4. Watch logs for connection or pool errors.
 
@@ -259,7 +259,7 @@ rotation will then need re-verifying.
 
 ## Post-rotation checklist
 
-- [ ] Health check passes: `curl -f https://brandblitz.io/api/health`
+- [ ] Health check passes: `curl -f https://contistell-BrandBlitz.io/api/health`
 - [ ] The affected flow works end-to-end (sign-in, OAuth, SMS, payout, deposit)
 - [ ] No spike in auth, signature, or connection errors for 15 minutes
 - [ ] Old secret removed from all stores (env, Docker secrets, CI)

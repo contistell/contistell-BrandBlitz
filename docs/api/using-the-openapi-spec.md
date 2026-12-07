@@ -1,6 +1,6 @@
 # Consuming the OpenAPI Spec
 
-BrandBlitz serves the generated OpenAPI document from the API process and also keeps a committed YAML copy in the repository.
+contistell-BrandBlitz serves the generated OpenAPI document from the API process and also keeps a committed YAML copy in the repository.
 
 ## Browse the interactive docs
 
@@ -23,7 +23,7 @@ The Scalar page reads the live JSON spec from `/docs/openapi.json`.
 ```bash
 curl -sS http://localhost:4000/docs/openapi.json \
   -H 'Accept: application/json' \
-  -o brandblitz.openapi.json
+  -o contistell-BrandBlitz.openapi.json
 ```
 
 For production, replace the host with the public API origin while keeping the `/docs/openapi.json` path.

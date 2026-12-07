@@ -1,5 +1,5 @@
 /**
- * Shared Vitest configuration options for BrandBlitz workspaces.
+ * Shared Vitest configuration options for contistell-BrandBlitz workspaces.
  *
  * Coverage provider and default reporters are defined once here so package
  * configs (apps/api, apps/web, packages/stellar, packages/storage, root) can

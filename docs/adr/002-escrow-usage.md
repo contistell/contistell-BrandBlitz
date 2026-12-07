@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-BrandBlitz's challenge model pays winners in USDC. Two flows had to
+contistell-BrandBlitz's challenge model pays winners in USDC. Two flows had to
 land before payouts could go live:
 
 - A way for a brand to fund a prize pool that the platform cannot

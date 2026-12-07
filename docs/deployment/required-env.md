@@ -35,22 +35,22 @@ printf '%s' "$HOT_WALLET_SECRET" | docker secret create hot_wallet_secret -
 | `JWT_SECRET`      | api         | Secret used to sign JWTs. Min 32 random bytes.                    |
 | `WEBHOOK_SECRET`  | api         | HMAC secret for inbound webhook validation.                       |
 | `NEXTAUTH_SECRET` | web         | NextAuth.js session signing key.                                  |
-| `NEXTAUTH_URL`    | api, web    | Public URL of the web app, e.g. `https://brandblitz.io`.          |
+| `NEXTAUTH_URL`    | api, web    | Public URL of the web app, e.g. `https://contistell-BrandBlitz.io`.          |
 | `WEB_URL`         | api         | Same as `NEXTAUTH_URL`.                                           |
 
 ## Database
 
 | Variable            | Service(s)            | Description                                                                                                              |
 | ------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `DATABASE_URL`      | api, worker           | PostgreSQL connection string (e.g., `postgresql://brandblitz:password@postgres:5432/brandblitz`). No default — required. |
+| `DATABASE_URL`      | api, worker           | PostgreSQL connection string (e.g., `postgresql://contistell-BrandBlitz:password@postgres:contistell/contistell-BrandBlitz`). No default — required. |
 | `REDIS_URL`         | api, worker           | Redis connection string (e.g., `redis://redis:6379/0`). No default — required.                                           |
-| `POSTGRES_PASSWORD` | postgres, api, worker | Postgres password for the `brandblitz` user.                                                                             |
+| `POSTGRES_PASSWORD` | postgres, api, worker | Postgres password for the `contistell-BrandBlitz` user.                                                                             |
 
 ## CORS
 
 | Variable          | Service(s) | Description                                                                                                                                                                                            |
 | ----------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `ALLOWED_ORIGINS` | api        | Comma-separated list of origins permitted by CORS. No default — required. Must use explicit origins only (wildcard `*` is rejected). Example: `https://brandblitz.app,https://staging.brandblitz.app`. |
+| `ALLOWED_ORIGINS` | api        | Comma-separated list of origins permitted by CORS. No default — required. Must use explicit origins only (wildcard `*` is rejected). Example: `https://contistell-BrandBlitz.app,https://staging.contistell-BrandBlitz.app`. |
 
 ## OAuth (Google)
 
@@ -74,17 +74,17 @@ See [rotate-s3-credentials runbook](../runbooks/rotate-s3-credentials.md).
 
 | Variable               | Service(s)  | Description                                                                                      |
 | ---------------------- | ----------- | ------------------------------------------------------------------------------------------------ |
-| `S3_ENDPOINT`          | api, worker | S3/MinIO endpoint URL (e.g., `https://s3.brandblitz.io`). No default — required.                 |
+| `S3_ENDPOINT`          | api, worker | S3/MinIO endpoint URL (e.g., `https://s3.contistell-BrandBlitz.io`). No default — required.                 |
 | `S3_ACCESS_KEY_ID`     | api, worker | S3 access key ID. No default — required.                                                         |
 | `S3_SECRET_ACCESS_KEY` | api, worker | S3 secret access key. No default — required.                                                     |
-| `S3_PUBLIC_URL`        | api, worker | Public-facing URL for asset links (e.g., `https://assets.brandblitz.io`). No default — required. |
+| `S3_PUBLIC_URL`        | api, worker | Public-facing URL for asset links (e.g., `https://assets.contistell-BrandBlitz.io`). No default — required. |
 | `MINIO_ROOT_USER`      | minio       | MinIO root user (only for local/staging MinIO, not used in production S3).                       |
 
 ## nginx
 
 | Variable | Service(s) | Description                                                                       |
 | -------- | ---------- | --------------------------------------------------------------------------------- |
-| `DOMAIN` | nginx      | Public domain, e.g. `brandblitz.io`. Required for TLS cert paths and server_name. |
+| `DOMAIN` | nginx      | Public domain, e.g. `contistell-BrandBlitz.io`. Required for TLS cert paths and server_name. |
 
 ## CI check
 

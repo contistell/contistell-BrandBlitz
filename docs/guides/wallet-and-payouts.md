@@ -1,13 +1,13 @@
 # Stellar Wallet Connection and Payout Flow
 
-This guide explains how to link a Stellar wallet address to your BrandBlitz account and how USDC prize payouts are settled to that address.
+This guide explains how to link a Stellar wallet address to your contistell-BrandBlitz account and how USDC prize payouts are settled to that address.
 
 ## Overview
 
-BrandBlitz pays out challenge prizes in **USDC on the Stellar network**. To receive payouts you must:
+contistell-BrandBlitz pays out challenge prizes in **USDC on the Stellar network**. To receive payouts you must:
 
 1. Have a Stellar wallet that holds a USDC trustline.
-2. Link your wallet address to your BrandBlitz account via `PATCH /users/me/wallet`.
+2. Link your wallet address to your contistell-BrandBlitz account via `PATCH /users/me/wallet`.
 3. Win or earn rewards — payouts are settled on-chain automatically.
 
 ---
@@ -50,7 +50,7 @@ Content-Type: application/json
 
 ## Step 2 — Establish a USDC Trustline
 
-Before BrandBlitz can send USDC to your wallet, the wallet must have an explicit **trustline** for the USDC asset issued by Centre (the Circle/Coinbase issuer on Stellar).
+Before contistell-BrandBlitz can send USDC to your wallet, the wallet must have an explicit **trustline** for the USDC asset issued by Centre (the Circle/Coinbase issuer on Stellar).
 
 **USDC asset details on Stellar:**
 
@@ -69,13 +69,13 @@ const usdcAsset = new Asset("USDC", "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJA
 const op = Operation.changeTrust({ asset: usdcAsset });
 ```
 
-If your wallet has no USDC trustline, BrandBlitz will hold your payout in escrow and retry after 24 hours. After three failed attempts you will receive an email notification.
+If your wallet has no USDC trustline, contistell-BrandBlitz will hold your payout in escrow and retry after 24 hours. After three failed attempts you will receive an email notification.
 
 ---
 
 ## Step 3 — How Payout Shares Are Calculated
 
-BrandBlitz challenges define a **prize pool** funded by the sponsoring brand. When a challenge closes, the backend runs a proportional settlement:
+contistell-BrandBlitz challenges define a **prize pool** funded by the sponsoring brand. When a challenge closes, the backend runs a proportional settlement:
 
 ```
 share_i = (score_i / Σ scores) × prize_pool_usdc
@@ -101,10 +101,10 @@ Once shares are calculated the platform submits a **Stellar batch payment transa
 | --------------- | ------------------------------ |
 | Settlement time | 3 – 5 seconds                  |
 | Transaction fee | ~$0.0007 per payment operation |
-| Fee payer       | BrandBlitz platform            |
-| Memo            | `BRANDBLITZ:<challenge_id>`    |
+| Fee payer       | contistell-BrandBlitz platform            |
+| Memo            | `contistell-BrandBlitz:<challenge_id>`    |
 
-You can verify your payout on any Stellar block explorer (Stellar Expert, StellarChain) by searching for your wallet address and filtering by the `BRANDBLITZ:` memo prefix.
+You can verify your payout on any Stellar block explorer (Stellar Expert, StellarChain) by searching for your wallet address and filtering by the `contistell-BrandBlitz:` memo prefix.
 
 ---
 

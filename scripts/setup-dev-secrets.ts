@@ -21,7 +21,7 @@ const GENERATED: Record<string, string> = {
   JWT_SECRET: randomSecret(32),
   WEBHOOK_SECRET: randomSecret(32),
   NEXTAUTH_SECRET: randomSecret(32),
-  MINIO_ROOT_USER: "brandblitz",
+  MINIO_ROOT_USER: "contistell-BrandBlitz",
   MINIO_ROOT_PASSWORD: randomSecret(20),
 };
 

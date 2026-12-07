@@ -10,7 +10,7 @@
 
 ## 1. Executive Summary
 
-When a scheduled BrandBlitz challenge transitions from upcoming to active, a synchronized wave of participants hits the session creation endpoints (`POST /sessions/:challengeId/warmup-start` and `POST /sessions/:challengeId/start`). Under expected launch events, up to **5,000 users** enter the challenge within the first **10 seconds** (~500 req/s average arrival rate, with an initial peak burst of ~1,500 req/s in the first 2 seconds).
+When a scheduled contistell-BrandBlitz challenge transitions from upcoming to active, a synchronized wave of participants hits the session creation endpoints (`POST /sessions/:challengeId/warmup-start` and `POST /sessions/:challengeId/start`). Under expected launch events, up to **5,000 users** enter the challenge within the first **10 seconds** (~500 req/s average arrival rate, with an initial peak burst of ~1,500 req/s in the first 2 seconds).
 
 ### Investigation Verdict
 
@@ -198,5 +198,5 @@ npx tsx scripts/benchmark-session-burst.ts
 Run the automated test suite:
 
 ```bash
-pnpm --filter @brandblitz/api test apps/api/src/routes/sessions.burst.test.ts
+pnpm --filter @contistell-BrandBlitz/api test apps/api/src/routes/sessions.burst.test.ts
 ```

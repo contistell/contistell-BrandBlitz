@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz builds a custom nginx image via `nginx/Dockerfile` that includes the
+contistell-BrandBlitz builds a custom nginx image via `nginx/Dockerfile` that includes the
 `ngx_brotli` dynamic module. Both gzip and brotli compression are enabled at the
 http level for JSON API responses and static assets. Compression levels are tuned
 for CPU efficiency (gzip level 5, brotli level 4).
@@ -29,7 +29,7 @@ nginx/templates/nginx.prod.conf.template
 
 | Variable | Example         | Description                                                       |
 | -------- | --------------- | ----------------------------------------------------------------- |
-| `DOMAIN` | `brandblitz.io` | Public domain — substituted into `server_name` and TLS cert paths |
+| `DOMAIN` | `contistell-BrandBlitz.io` | Public domain — substituted into `server_name` and TLS cert paths |
 
 Set it in your deploy environment or `.env` file. The prod compose passes it through:
 

@@ -1,13 +1,13 @@
 # Security Policy
 
-BrandBlitz takes security seriously. This document describes how to report security vulnerabilities and access security-related runbooks.
+contistell-BrandBlitz takes security seriously. This document describes how to report security vulnerabilities and access security-related runbooks.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in BrandBlitz, please report it responsibly:
+If you discover a security vulnerability in contistell-BrandBlitz, please report it responsibly:
 
 1. **Do not open a public GitHub issue** for the vulnerability
-2. Email the security team at [security@brandblitz.app](mailto:security@brandblitz.app) with:
+2. Email the security team at [security@contistell-BrandBlitz.app](mailto:security@contistell-BrandBlitz.app) with:
    - A description of the vulnerability
    - Steps to reproduce (if applicable)
    - The potential impact
@@ -29,7 +29,7 @@ If you suspect a credential or API key has been leaked:
 
 1. Rotate the secret immediately using the [Secrets Rotation Runbook](docs/runbooks/rotate-secrets.md)
 2. Review logs for unauthorized activity during the compromise window
-3. File an issue or email [security@brandblitz.app](mailto:security@brandblitz.app) with the timeline
+3. File an issue or email [security@contistell-BrandBlitz.app](mailto:security@contistell-BrandBlitz.app) with the timeline
 
 ### Secrets Rotation Schedule
 
@@ -72,4 +72,4 @@ All code changes undergo:
 
 ## Questions?
 
-For security-related questions, contact [security@brandblitz.app](mailto:security@brandblitz.app).
+For security-related questions, contact [security@contistell-BrandBlitz.app](mailto:security@contistell-BrandBlitz.app).

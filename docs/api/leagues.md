@@ -42,7 +42,7 @@ Requires a valid `Authorization: Bearer <token>` header.
 
 ```bash
 curl -H "Authorization: Bearer eyJhbG..." \
-  https://api.brandblitz.io/leagues/current
+  https://api.contistell-BrandBlitz.io/leagues/current
 ```
 
 ### Response
@@ -59,7 +59,7 @@ curl -H "Authorization: Bearer eyJhbG..." \
     {
       "user_id": "u0a80001-...",
       "display_name": "Alex R.",
-      "avatar_url": "https://assets.brandblitz.io/avatars/u0a8...png",
+      "avatar_url": "https://assets.contistell-BrandBlitz.io/avatars/u0a8...png",
       "league": "silver",
       "week_start": "2026-08-24T00:00:00.000Z",
       "group_id": 3,

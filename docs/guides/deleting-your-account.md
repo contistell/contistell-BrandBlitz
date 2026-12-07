@@ -1,6 +1,6 @@
 # Deleting Your Account
 
-A plain-language guide to requesting deletion of your BrandBlitz account: how to start it,
+A plain-language guide to requesting deletion of your contistell-BrandBlitz account: how to start it,
 what happens to your data, and how to cancel if you change your mind.
 
 > This guide is the player-friendly version of the internal
@@ -23,7 +23,7 @@ what happens to your data, and how to cancel if you change your mind.
 If you'd rather call the API directly (e.g. for testing), the same flow is:
 
 ```bash
-curl -X POST https://api.brandblitz.io/me/delete-account \
+curl -X POST https://api.contistell-BrandBlitz.io/me/delete-account \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"email": "you@example.com"}'
@@ -60,7 +60,7 @@ and canceling is a single request away (see below).
 
 ## What actually happens to your data
 
-When the grace period ends, BrandBlitz **anonymises** your account rather than deleting
+When the grace period ends, contistell-BrandBlitz **anonymises** your account rather than deleting
 the row outright. Concretely:
 
 - Your **email, Google login link, display name, username, avatar, phone number, and
@@ -98,7 +98,7 @@ Changed your mind? As long as the 30-day grace period hasn't finished yet, you c
 Via the API:
 
 ```bash
-curl -X DELETE https://api.brandblitz.io/me/delete-account \
+curl -X DELETE https://api.contistell-BrandBlitz.io/me/delete-account \
   -H "Authorization: Bearer $TOKEN"
 ```
 

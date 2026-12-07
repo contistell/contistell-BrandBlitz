@@ -34,14 +34,14 @@ Optional (`authenticateOptional`). Unauthenticated responses are cached at the C
 ### Example Request — Unauthenticated
 
 ```bash
-curl https://api.brandblitz.io/badges
+curl https://api.contistell-BrandBlitz.io/badges
 ```
 
 ### Example Request — Authenticated with category filter
 
 ```bash
 curl -H "Authorization: Bearer eyJhbG..." \
-  "https://api.brandblitz.io/badges?category=streak"
+  "https://api.contistell-BrandBlitz.io/badges?category=streak"
 ```
 
 ### Response — Unauthenticated
@@ -119,7 +119,7 @@ Flushes the badge definitions cache in Redis. This is an **internal admin endpoi
 
 ```bash
 curl -X POST -H "Authorization: Bearer <admin_token>" \
-  https://api.brandblitz.io/badges/flush
+  https://api.contistell-BrandBlitz.io/badges/flush
 ```
 
 Returns `204 No Content` on success. Requires `role = admin`.

@@ -1,6 +1,6 @@
 # Public Brand Discovery API
 
-The public brand listing endpoint provides unauthenticated access to the BrandBlitz brand catalog. This is the only brand-listing endpoint that does not require authentication.
+The public brand listing endpoint provides unauthenticated access to the contistell-BrandBlitz brand catalog. This is the only brand-listing endpoint that does not require authentication.
 
 ## GET /brands/public
 
@@ -25,7 +25,7 @@ Returns a list of all non-deleted brands with their active challenge counts.
       "id": "550e8400-e29b-41d4-a716-446655440000",
       "name": "Acme Corp",
       "tagline": "Building the future",
-      "logo_url": "https://cdn.brandblitz.io/logos/acme.webp",
+      "logo_url": "https://cdn.contistell-BrandBlitz.io/logos/acme.webp",
       "primary_color": "#6366f1",
       "category": null,
       "active_challenge_count": 3
@@ -57,7 +57,7 @@ Only non-deleted brands are returned (`deleted_at IS NULL`).
 ### Example
 
 ```bash
-curl -s https://api.brandblitz.io/brands/public | jq .
+curl -s https://api.contistell-BrandBlitz.io/brands/public | jq .
 ```
 
 ```json
@@ -67,7 +67,7 @@ curl -s https://api.brandblitz.io/brands/public | jq .
       "id": "550e8400-e29b-41d4-a716-446655440000",
       "name": "Acme Corp",
       "tagline": "Building the future",
-      "logo_url": "https://cdn.brandblitz.io/logos/acme.webp",
+      "logo_url": "https://cdn.contistell-BrandBlitz.io/logos/acme.webp",
       "primary_color": "#6366f1",
       "category": null,
       "active_challenge_count": 3

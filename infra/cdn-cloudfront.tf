@@ -1,9 +1,9 @@
 # Terraform configuration for CloudFront CDN distribution.
-# Apply with: terraform apply -var="domain=brandblitz.app" -var="origin_bucket=brand-assets"
+# Apply with: terraform apply -var="domain=contistell-BrandBlitz.app" -var="origin_bucket=brand-assets"
 # Ensure bucket is configured as an S3 origin or behind a load balancer.
 
 variable "domain" {
-  description = "The CDN hostname (e.g. assets.brandblitz.app)"
+  description = "The CDN hostname (e.g. assets.contistell-BrandBlitz.app)"
   type        = string
 }
 
@@ -35,7 +35,7 @@ resource "aws_cloudfront_distribution" "cdn" {
 
   enabled             = true
   is_ipv6_enabled     = true
-  comment             = "BrandBlitz asset CDN — immutable content-hashed URLs"
+  comment             = "contistell-BrandBlitz asset CDN — immutable content-hashed URLs"
   default_root_object = ""
 
   default_cache_behavior {

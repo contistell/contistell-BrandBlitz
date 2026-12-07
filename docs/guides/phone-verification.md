@@ -1,6 +1,6 @@
 # Phone Verification
 
-BrandBlitz uses SMS-based phone verification to reduce fraud and enforce ownership of phone numbers. This guide explains why phone verification matters, how the OTP flow works, and the rate limits and error handling you can expect.
+contistell-BrandBlitz uses SMS-based phone verification to reduce fraud and enforce ownership of phone numbers. This guide explains why phone verification matters, how the OTP flow works, and the rate limits and error handling you can expect.
 
 ## Why Phone Verification?
 
@@ -110,7 +110,7 @@ Phone numbers are stored securely using one-way hashing, as documented in [docs/
 - The user's raw phone number is not stored in the database
 - Only the hash is recorded, so a database leak does not expose phone numbers
 
-The Twilio Verify service handles the SMS delivery and OTP validation; BrandBlitz never stores or transmits the raw phone number except to Twilio.
+The Twilio Verify service handles the SMS delivery and OTP validation; contistell-BrandBlitz never stores or transmits the raw phone number except to Twilio.
 
 ## Retry and Error Handling
 

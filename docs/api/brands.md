@@ -43,7 +43,7 @@ Public directory of all brands with active challenge counts. No auth required.
       "id": "uuid",
       "name": "Stellar Pay",
       "tagline": "Payments reimagined",
-      "logo_url": "https://storage.brandblitz.io/brands/...",
+      "logo_url": "https://storage.contistell-BrandBlitz.io/brands/...",
       "primary_color": "#6B46C1",
       "active_challenge_count": 2
     }
@@ -545,7 +545,7 @@ Register an outbound webhook subscription for challenge lifecycle events.
 
 ```json
 {
-  "url": "https://your-app.com/webhooks/brandblitz",
+  "url": "https://your-app.com/contistell/contistell-BrandBlitz",
   "secret": "min-16-char-secret",
   "eventTypes": ["challenge.created", "challenge.activated", "challenge.settled"]
 }

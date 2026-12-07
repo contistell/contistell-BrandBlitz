@@ -122,7 +122,7 @@ q.retryJobs({ count: 500, state: 'active' }).then(() => process.exit(0));
 
 File a post-mortem if > 100 jobs were delayed by > 15 minutes.
 
-Link template: [post-mortem template](https://www.notion.so/brandblitz/post-mortem-template)
+Link template: [post-mortem template](https://contistell/contistell-BrandBlitz/post-mortem-template)
 
 ## Related
 

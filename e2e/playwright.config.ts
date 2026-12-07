@@ -11,7 +11,7 @@ export default defineConfig({
     : [["list"]],
   webServer: {
     command:
-      "corepack pnpm --filter @brandblitz/config build && corepack pnpm --filter @brandblitz/web dev",
+      "corepack pnpm --filter @contistell-BrandBlitz/config build && corepack pnpm --filter @contistell-BrandBlitz/web dev",
     url: "http://localhost:3000",
     reuseExistingServer: true,
     timeout: 120_000,

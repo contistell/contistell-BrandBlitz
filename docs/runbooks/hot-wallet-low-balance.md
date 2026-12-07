@@ -102,7 +102,7 @@ If this was triggered prematurely, adjust `LOW_BALANCE_THRESHOLD` in the monitor
 File a post-mortem if the wallet was dry for > 10 minutes or > 20 payouts failed.
 Investigate: why was the auto-funding pipeline not triggered? Is there a brand deposit stuck upstream?
 
-Link template: [post-mortem template](https://www.notion.so/brandblitz/post-mortem-template)
+Link template: [post-mortem template](https://contistell/contistell-BrandBlitz/post-mortem-template)
 
 ## Related
 

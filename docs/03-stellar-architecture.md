@@ -2,7 +2,7 @@
 
 ## Overview
 
-BrandBlitz uses Stellar for all on-chain operations: prize-pool custody, deposit detection, and winner payouts. The system is designed to be **non-custodial by default** — the platform never holds user funds. Prize pools are escrowed in a Soroban smart contract, deposits are detected via Soroban event polling, and payouts are settled atomically on-chain.
+contistell-BrandBlitz uses Stellar for all on-chain operations: prize-pool custody, deposit detection, and winner payouts. The system is designed to be **non-custodial by default** — the platform never holds user funds. Prize pools are escrowed in a Soroban smart contract, deposits are detected via Soroban event polling, and payouts are settled atomically on-chain.
 
 ```
                           Stellar Network
@@ -20,7 +20,7 @@ BrandBlitz uses Stellar for all on-chain operations: prize-pool custody, deposit
           │  Soroban RPC    │  Horizon REST
           ▼                 ▼
 ┌──────────────────────────────────────────────────────────────────┐
-│                      BrandBlitz Backend                          │
+│                      contistell-BrandBlitz Backend                          │
 │                                                                  │
 │  ┌─────────────────────┐    ┌─────────────────────────────────┐ │
 │  │  Express API        │    │  Deposit Monitor Service        │ │
